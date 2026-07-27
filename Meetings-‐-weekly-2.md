@@ -13,7 +13,7 @@
 - Samuel Salazar
 - Daniel Villegas
 - Santiago Meneses
-- [Fourth Team Member]
+- Juan Fernando Duque
 
 ---
 
@@ -80,7 +80,7 @@ The team will focus on the following activities:
 | **Samuel Salazar** | Led the sprint planning session, coordinated the project organization, defined and prioritized the Product Backlog, prepared the Product Requirements Specification, organized the GitHub Project and Wiki, and coordinated the technical planning for the MVP. |
 | **Daniel Villegas** | Participated in the definition and validation of product requirements, contributed to backlog refinement, and collaborated in planning activities. |
 | **Santiago Meneses** | Supported the requirements analysis, participated in sprint planning, and reviewed project documentation. |
-| **Fourth Team Member** | Collaborated in planning activities, documentation review, and project organization. |
+| **Juan Fernando Duque** | Collaborated in planning activities, documentation review, and project organization. |
 
 ---
 
