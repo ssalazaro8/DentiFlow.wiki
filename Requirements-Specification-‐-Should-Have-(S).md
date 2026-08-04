@@ -52,33 +52,7 @@ Reports
 
 Reports must summarize production performance and case status.
 
-## FR-08 – Patient Records
 
-**Condition**
-
-When a dental case is created.
-
-**System**
-
-DentiFlow
-
-**Priority**
-
-Should Have (S)
-
-**Requirement**
-
-The system **should** maintain patient records associated with dental cases.
-
-**Object**
-
-Patient Records
-
-**Validity**
-
-Each patient must be linked to one or more dental cases.
-
----
 
 ## FR-09 – Technician Assignment
 
