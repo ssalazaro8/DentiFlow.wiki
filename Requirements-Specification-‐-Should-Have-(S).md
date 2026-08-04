@@ -1,5 +1,57 @@
 # Should Have (S)
 
+### FR-06 – Production Dashboard
+
+**Condition**
+
+When users access the dashboard.
+
+**System**
+
+DentiFlow
+
+**Priority**
+
+Should Have (S)
+
+**Requirement**
+
+The system **shall** display key production indicators.
+
+**Object**
+
+Dashboard
+
+**Validity**
+
+Dashboard information must be updated in real time.
+
+### FR-07 – Operational Reports
+
+**Condition**
+
+When users request reports.
+
+**System**
+
+DentiFlow
+
+**Priority**
+
+Should Have (S)
+
+**Requirement**
+
+The system **shall** generate operational reports.
+
+**Object**
+
+Reports
+
+**Validity**
+
+Reports must summarize production performance and case status.
+
 ## FR-08 – Patient Records
 
 **Condition**
