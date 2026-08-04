@@ -1,170 +1,167 @@
-# Must Have (M)
+# Functional Requirements - Must Have (M)
 
 ## FR-01 – Dental Case Management
-
 **Condition**
-
 When a dental clinic submits a new treatment request.
 
 **System**
-
 DentiFlow
 
 **Priority**
-
 Must Have (M)
 
 **Requirement**
-
-The system **shall** create, update, and register dental cases throughout their lifecycle.
+The system **shall** register dental cases throughout their lifecycle.
 
 **Object**
-
 Dental Case
 
 **Validity**
-
 Each dental case must store patient information, clinic information, assigned technician, status, due date, and related files.
 
 ---
 
 ## FR-02 – Digital Case Files Management
-
 **Condition**
-
 When a clinic uploads digital files.
 
 **System**
-
 DentiFlow
 
 **Priority**
-
 Must Have (M)
 
 **Requirement**
-
-The system **shall** upload users to upload and manage STL files, X-rays, photographs, prescriptions, and other supporting documents.
+The system **shall** store STL files, X-rays, photographs, prescriptions, and supporting documents.
 
 **Object**
-
 Digital Case Files
 
 **Validity**
-
-Uploaded files must be successfully linked to the corresponding dental case.
+Uploaded files must link to the corresponding dental case.
 
 ---
 
 ## FR-03 – Production Workflow Management
-
 **Condition**
-
 When a dental case progresses through production.
 
 **System**
-
 DentiFlow
 
 **Priority**
-
 Must Have (M)
 
 **Requirement**
-
 The system **shall** track the production workflow of every dental case.
 
 **Object**
-
 Production Workflow
 
 **Validity**
-
-Every workflow stage must be stored and updated correctly.
+Every workflow stage must store its updated status correctly.
 
 ---
 
 ## FR-04 – Dental Clinic Management
-
 **Condition**
-
-When a new client is registered.
+When a new client accesses the system.
 
 **System**
-
 DentiFlow
 
 **Priority**
-
 Must Have (M)
 
 **Requirement**
-
 The system **shall** register dental clinics.
 
 **Object**
-
 Dental Clinic
 
 **Validity**
-
-Each clinic must have complete contact information and associated dental cases.
+Each clinic must maintain complete contact information and associated dental cases.
 
 ---
 
 ## FR-05 – Material Inventory Management
-
 **Condition**
-
 When inventory transactions occur.
 
 **System**
-
 DentiFlow
 
 **Priority**
-
 Must Have (M)
 
 **Requirement**
-
 The system **shall** record laboratory inventory.
 
 **Object**
-
 Inventory
 
 **Validity**
-
-Inventory quantities must always reflect the available stock.
+Inventory quantities must reflect available stock at all times.
 
 ---
 
 ## FR-08 – Patient Records
-
 **Condition**
-
-When a dental case is created.
+When a dental case enters the system.
 
 **System**
-
 DentiFlow
 
 **Priority**
-
 Must Have (M)
 
 **Requirement**
-
-The system **should** maintain patient records associated with dental cases.
+The system **shall** maintain patient records associated with dental cases.
 
 **Object**
-
 Patient Records
 
 **Validity**
-
-Each patient must be linked to one or more dental cases.
+Each patient must link to one or more dental cases.
 
 ---
 
+## FR-15 – Authentication
+**Condition**
+When users request access to the application.
+
+**System**
+DentiFlow
+
+**Priority**
+Must Have (M)
+
+**Requirement**
+The system **shall** authenticate users before granting access.
+
+**Object**
+Authentication
+
+**Validity**
+Only authenticated users must access protected resources.
+
+---
+
+## FR-16 – User Roles
+**Condition**
+When users perform system operations.
+
+**System**
+DentiFlow
+
+**Priority**
+Must Have (M)
+
+**Requirement**
+The system **shall** enforce permissions based on user roles.
+
+**Object**
+User Roles
+
+**Validity**
+Permissions must restrict unauthorized operations.
