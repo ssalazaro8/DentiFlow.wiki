@@ -36,7 +36,7 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 
 ---
 
-## Elevator Pitch (versión continua para presentar)
+# Elevator Pitch 
 
 > **Buenos días. Somos el equipo conformado por Samuel Salazar, Daniel Villegas, Santiago Meneses y Juan Duque, y queremos presentar DentiFlow.**
 >
