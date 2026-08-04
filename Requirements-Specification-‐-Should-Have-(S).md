@@ -72,7 +72,7 @@ Should Have (S)
 
 **Requirement**
 
-The system **should** allow users to track the status of dental cases.
+The system **should** track the status of dental cases.
 
 **Object**
 
