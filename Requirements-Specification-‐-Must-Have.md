@@ -16,7 +16,7 @@ Must Have (M)
 
 **Requirement**
 
-The system **shall** create, update, and manage dental cases throughout their lifecycle.
+The system **shall** create, update, and register dental cases throughout their lifecycle.
 
 **Object**
 
@@ -44,7 +44,7 @@ Must Have (M)
 
 **Requirement**
 
-The system **shall** allow users to upload and manage STL files, X-rays, photographs, prescriptions, and other supporting documents.
+The system **shall** upload users to upload and manage STL files, X-rays, photographs, prescriptions, and other supporting documents.
 
 **Object**
 
@@ -72,7 +72,7 @@ Must Have (M)
 
 **Requirement**
 
-The system **shall** manage the production workflow of every dental case.
+The system **shall** track the production workflow of every dental case.
 
 **Object**
 
@@ -100,7 +100,7 @@ Must Have (M)
 
 **Requirement**
 
-The system **shall** register and manage dental clinics.
+The system **shall** register dental clinics.
 
 **Object**
 
@@ -128,7 +128,7 @@ Must Have (M)
 
 **Requirement**
 
-The system **shall** manage laboratory inventory.
+The system **shall** record laboratory inventory.
 
 **Object**
 
