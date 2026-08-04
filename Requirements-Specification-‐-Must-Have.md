@@ -208,3 +208,46 @@ Case Status History
 
 **Validity**  
 Each status change must store the responsible user and timestamp.
+
+
+## FR-23 – Workflow Stage Configuration
+
+**Condition**  
+When a laboratory manager configures the production workflow.
+
+**System**  
+DentiFlow
+
+**Priority**  
+Must Have (M)
+
+**Requirement**  
+The system **shall** store production workflow stage configurations.
+
+**Object**  
+Workflow Stages
+
+**Validity**  
+Each laboratory's configured stage sequence must remain independent from other laboratories.
+
+---
+
+## FR-24 – Case File Download
+
+**Condition**  
+When an authorized user requests a case file.
+
+**System**  
+DentiFlow
+
+**Priority**  
+Must Have (M)
+
+**Requirement**  
+The system **shall** download digital case files.
+
+**Object**  
+Digital Case Files
+
+**Validity**  
+Only users associated with the dental case must be able to download its files.
