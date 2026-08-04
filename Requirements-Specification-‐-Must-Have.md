@@ -152,7 +152,7 @@ DentiFlow
 
 **Priority**
 
-Must Have (M)
+Should Have (S)
 
 **Requirement**
 
@@ -180,7 +180,7 @@ DentiFlow
 
 **Priority**
 
-Must Have (M)
+Should Have (S)
 
 **Requirement**
 
