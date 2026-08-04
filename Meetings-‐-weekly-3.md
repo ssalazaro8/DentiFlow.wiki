@@ -1,15 +1,102 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Meetings ‐ Weekly 3</span></h1><p class="isSelectedEnd"><strong><span>Project:</span></strong><span> DentiFlow</span><br><strong><span>Sprint:</span></strong><span> Sprint 1</span><br><strong><span>Meeting Type:</span></strong><span> Weekly Meeting</span><br><strong><span>Date:</span></strong><span> August 3, 2026</span><br><strong><span>Duration:</span></strong><span> 30 Minutes</span></p><h2><span>Attendees</span></h2><ul data-spread="false"><li><span>Samuel Salazar</span></li><li><span>Daniel Villegas</span></li><li><span>Santiago Meneses</span></li><li><span>Juan Fernando Duque</span></li></ul><h2><span>Meeting Objective</span></h2><p class="isSelectedEnd"><span>Review the progress made during the second week of Sprint 1, validate the initial technical decisions, distribute the first development tasks, and define the deliverables for the first functional iteration of DentiFlow.</span></p><div contenteditable="false"><hr></div><h2><span>Progress Since Last Meeting</span></h2><p class="isSelectedEnd"><span>During this week, the team continued transitioning from the planning phase to the implementation phase.</span></p><p class="isSelectedEnd"><span>The following progress was achieved:</span></p><ul data-spread="false"><li><span>Defined the technology stack for the project:</span><ul data-spread="false"><li><strong><span>Backend:</span></strong><span> Python with Django.</span></li><li><strong><span>Architecture Pattern:</span></strong><span> Django MVT (Model-View-Template).</span></li><li><strong><span>Frontend:</span></strong><span> HTML, CSS, Bootstrap and Django Templates.</span></li><li><strong><span>Database:</span></strong><span> SQLite for the initial development stage.</span></li></ul></li><li><span>Began designing the software architecture following Django's MVT pattern.</span></li><li><span>Started organizing the project structure, including applications, folders, templates, static files, and configuration files.</span></li><li><span>Continued refining the Product Backlog and validating the MVP scope.</span></li><li><span>Initiated discussions regarding the first user interface proposal for the MVP.</span></li><li><span>Defined the first implementation priorities for Sprint 1.</span></li></ul><div contenteditable="false"><hr></div><h2><span>Challenges and Risks</span></h2><p class="isSelectedEnd"><span>The team identified the following considerations:</span></p><ul data-spread="false"><li><span>Since the project is entering the implementation phase, maintaining a clean project structure from the beginning is essential to avoid future refactoring.</span></li><li><span>The first UI mockups should prioritize usability rather than visual complexity.</span></li><li><span>The team agreed to focus on delivering a working prototype before adding advanced features.</span></li></ul><div contenteditable="false"><hr></div><h2><span>Decisions Made</span></h2><p class="isSelectedEnd"><span>The following decisions were agreed upon:</span></p><ul data-spread="false"><li><span>Adopt Django's </span><strong><span>Model-View-Template (MVT)</span></strong><span> architecture as the standard project structure.</span></li><li><span>Use Bootstrap to accelerate the development of responsive interfaces.</span></li><li><span>Keep the initial implementation focused on the core workflow of dental case management.</span></li><li><span>Divide the work into small independent tasks to simplify integration.</span></li><li><span>Review the repository structure collectively before implementing additional modules.</span></li></ul><div contenteditable="false"><hr></div><h2><span>Action Plan for the Next Week</span></h2><p class="isSelectedEnd"><span>The team will focus on the following activities:</span></p><ul data-spread="false"><li><span>Finish organizing the Django project structure.</span></li><li><span>Create the first Django applications.</span></li><li><span>Design the initial database models.</span></li><li><span>Prepare low-fidelity UI mockups.</span></li><li><span>Build the base layout using Bootstrap.</span></li><li><span>Configure URLs, templates and static resources.</span></li><li><span>Begin implementing the first CRUD module for the MVP.</span></li></ul><div contenteditable="false"><hr></div><h2><span></span></h2>
 
-Meeting Outcome
 
-The team successfully completed the transition from planning to implementation. The technology stack has been finalized, the initial architecture has been defined using Django's MVT pattern, and the first implementation tasks have been assigned.
+<h1>Weekly Report (29/07 - 04/08) — DentiFlow, Sprint 1</h1>
 
-The next objective is to have a structured Django project, initial database models, Bootstrap-based interface mockups, and the first functional components of the MVP ready for review during the next Sprint meeting.
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Coordinated the definition of the technology stack (Django, MVT pattern, Bootstrap, SQLite).</li>
+          <li>Led the design of the software architecture following Django's MVT pattern.</li>
+          <li>Coordinated the organization of the project structure (apps, folders, templates, static and config files).</li>
+          <li>Continued refining the Product Backlog and validating the MVP scope.</li>
+          <li>Defined the first implementation priorities for Sprint 1.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start to avoid future refactoring, and prioritizing usability over visual complexity in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Finish organizing the Django project structure.</li>
+          <li>Coordinate the creation of the first Django applications.</li>
+          <li>Review the repository structure with the team before adding more modules.</li>
+          <li>Follow up on the first CRUD module implementation for the MVP.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Participated in defining the technology stack.</li>
+          <li>Contributed to the initial discussions on the first UI proposal for the MVP.</li>
+          <li>Helped refine the Product Backlog.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Prepare low-fidelity UI mockups.</li>
+          <li>Support the base layout using Bootstrap.</li>
+          <li>Contribute to the first CRUD module implementation.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Supported the design of the software architecture (MVT pattern).</li>
+          <li>Helped organize the project structure and configuration files.</li>
+          <li>Participated in validating the MVP scope.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Design the initial database models.</li>
+          <li>Configure URLs, templates and static resources.</li>
+          <li>Support the first CRUD module implementation.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Participated in the discussions on the technology stack and architecture.</li>
+          <li>Contributed to organizing the project structure.</li>
+          <li>Supported the initial UI proposal discussions.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Create the first Django applications.</li>
+          <li>Support the base layout using Bootstrap.</li>
+          <li>Help configure URLs, templates and static resources.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-<!--EndFragment-->
 </body>
 </html>
-
-
