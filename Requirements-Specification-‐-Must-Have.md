@@ -140,3 +140,31 @@ Inventory quantities must always reflect the available stock.
 
 ---
 
+## FR-08 – Patient Records
+
+**Condition**
+
+When a dental case is created.
+
+**System**
+
+DentiFlow
+
+**Priority**
+
+Must Have (M)
+
+**Requirement**
+
+The system **should** maintain patient records associated with dental cases.
+
+**Object**
+
+Patient Records
+
+**Validity**
+
+Each patient must be linked to one or more dental cases.
+
+---
+
