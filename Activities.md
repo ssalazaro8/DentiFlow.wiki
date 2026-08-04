@@ -42,7 +42,7 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 >
 > Actualmente, muchos laboratorios dentales gestionan sus operaciones mediante WhatsApp, llamadas, hojas de cálculo y procesos manuales, lo que genera problemas de comunicación, retrasos, poca trazabilidad y mayores costos operativos.
 >
-> **DentiFlow** nace como una plataforma web bajo el modelo **SaaS** que centraliza toda la gestión de laboratorios dentales en un solo lugar. Nuestra solución permite administrar órdenes de trabajo, realizar seguimiento en tiempo real de cada caso, compartir archivos clínicos, controlar inventarios, gestionar la facturación y facilitar la comunicación entre laboratorios, clínicas y odontólogos.
+> **DentiFlow** nace como una aplicacion web bajo el modelo **SaaS** que centraliza toda la gestión de laboratorios dentales en un solo lugar. Nuestra solución permite administrar órdenes de trabajo, realizar seguimiento en tiempo real de cada caso, compartir archivos clínicos, controlar inventarios, gestionar la facturación y facilitar la comunicación entre laboratorios, clínicas y odontólogos.
 >
 > A diferencia de las herramientas tradicionales, DentiFlow ofrece un ecosistema digital centralizado, escalable y completamente trazable, que mejora la eficiencia operativa, reduce tiempos de respuesta y contribuye a brindar un mejor servicio a los pacientes.
 >
