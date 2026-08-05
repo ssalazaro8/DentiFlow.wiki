@@ -105,24 +105,33 @@ Inventory quantities must reflect available stock at all times.
 
 ---
 
-## FR-08 – Patient Records
-**Condition**
-When a dental case enters the system.
+## FR-08 – Laboratory Search
 
-**System**
+Condition
+
+When a clinic or dentist searches for a laboratory.
+
+System
+
 DentiFlow
 
-**Priority**
+Priority
+
 Must Have (M)
 
-**Requirement**
-The system **shall** record patient records associated with dental cases.
+Requirement
 
-**Object**
-Patient Records
+The system shall allow users to search and filter laboratories based on location, rating, services offered, and availability.
 
-**Validity**
-Each patient must link to one or more dental cases.
+Object
+
+Laboratory Search
+
+Validity
+
+Search results must display only laboratories that match the selected filters.
+
+
 
 ---
 
