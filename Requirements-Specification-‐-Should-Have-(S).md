@@ -74,7 +74,7 @@ DentiFlow
 Should Have (S)
 
 **Requirement**
-The system **should** track the status of dental cases.
+The system **should** display the status of dental cases.
 
 **Object**
 Case Tracking
