@@ -399,3 +399,6 @@ No user group is assumed to have specific accessibility needs identified at this
 
 - **DR08** — The database SHALL support automated daily backups with a defined recovery point objective (RPO) of 24 hours and be recoverable to a consistent state without loss of referential integrity between related entities.
 ---
+
+- ** LINK DEL VIDEO ** 
+https://drive.google.com/drive/folders/1vcAfmTY0gtO0MD8VBH7oPdrurDiOuPEB?usp=sharing
