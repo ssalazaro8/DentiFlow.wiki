@@ -149,19 +149,19 @@ No user group is assumed to have specific accessibility needs identified at this
 - Object: User Roles
 - Validity: Permissions must restrict unauthorized operations.
 
-**FR-24 – Workflow Stage Configuration**
+**FR-23 – Workflow Stage Configuration**
 - Condition: When a lab manager configures the laboratory's workflow.
 - System: DentiFlow
 - Priority: Must Have (M)
-- Requirement: The system shall allow laboratory managers to configure the sequence of production workflow stages for their laboratory.
+- Requirement: The system shall store laboratory managers to configure the sequence of production workflow stages for their laboratory.
 - Object: Workflow Stages
 - Validity: Each laboratory's configured stage sequence must remain independent from other laboratories.
 
-**FR-26 – Case File Download**
+**FR-24 – Case File Download**
 - Condition: When an authorized user requests a case file.
 - System: DentiFlow
 - Priority: Must Have (M)
-- Requirement: The system shall allow authorized users to download files attached to a dental case.
+- Requirement: The system shall download authorized users to download files attached to a dental case.
 - Object: Digital Case Files
 - Validity: Only users associated with the case may download its files.
 ---
