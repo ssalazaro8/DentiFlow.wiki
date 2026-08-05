@@ -53,7 +53,7 @@ DentiFlow
 Should Have (S)
 
 **Requirement**
-The system **should** assign technicians to dental cases.
+The system **should** record technicians to dental cases.
 
 **Object**
 Technician Assignment
