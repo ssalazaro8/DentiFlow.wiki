@@ -371,4 +371,31 @@ No user group is assumed to have specific accessibility needs identified at this
 - Requirement: The system won't include AI-based quality inspection features in the MVP.
 - Object: AI Quality Assistant
 - Validity: Out of scope for the current release.
+
+#### 2.2 Usability Requirements
+- **UR01** — A first-time dentist user SHALL be able to create and submit a new laboratory order in 5 minutes or less without external assistance.
+- **UR02** — At least 90% of participants in a usability test SHALL successfully upload an X-ray or STL file to an order on their first attempt.
+- **UR03** — The order status and workflow stage SHALL be identifiable by the user within 3 seconds of viewing the order screen, measured through a usability test with representative users.
+- **UR04** — The system's core screens (order creation, case tracking, chat) SHALL render correctly and remain fully operable on screen widths from 768px (tablet) to 1920px (desktop).
+- **UR05** — Users SHALL require no more than 3 clicks to navigate from the main dashboard to any active order's detail view.
+- **UR06** — In a post-task survey using a 5-point satisfaction scale, users SHALL report an average satisfaction score of at least 4.0 for the order creation workflow.
+- **UR07** — The system SHALL display an inline, specific error message (not a generic error) for every input validation failure across all forms.
+- **UR08** — A new laboratory technician SHALL be able to update an order's workflow stage without consulting documentation, verified with a task success rate of at least 85% in usability testing.
+
+#### 2.3 Logical database requirements
+- **DR01** — The database SHALL maintain distinct entities for Users, Roles, Laboratories (Tenants), Customers, Patients, Orders, Files, Workflow Stages, Chat Messages, Notifications, Inventory Items, Material Consumption, and Invoices, with defined relationships between them (e.g., one Patient has many Orders; one Order has many Files).
+
+- **DR02** — Patient and order records SHALL be retained for a minimum of 5 years after the last associated activity, in line with typical clinical record-keeping practice, unless a deletion is explicitly requested and authorized.
+
+- **DR03** — Every Order record SHALL enforce referential integrity to exactly one Patient record and exactly one Customer (clinic) record; deletion of a Patient or Customer with active Orders SHALL be prevented.
+
+- **DR04** — Order and Timeline data SHALL be optimized for high-frequency read access, since order status is expected to be queried multiple times per minute across active laboratory tenants during business hours.
+
+- **DR05** — Patient and Order search fields (patient name, identification number, order ID) SHALL be indexed to support search queries returning results within 2 seconds for databases of up to 50,000 patient records.
+
+- **DR06** — The database SHALL store an immutable audit trail entry for every create, update, and delete operation on Orders, Patients, and Invoices, including the acting user, timestamp, and prior value.
+
+- **DR07** — All data belonging to a given laboratory tenant SHALL be logically separated (e.g., via tenant identifier scoping) from data belonging to any other tenant, at the database query level.
+
+- **DR08** — The database SHALL support automated daily backups with a defined recovery point objective (RPO) of 24 hours and be recoverable to a consistent state without loss of referential integrity between related entities.
 ---
