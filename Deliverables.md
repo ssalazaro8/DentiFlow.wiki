@@ -149,11 +149,27 @@ No user group is assumed to have specific accessibility needs identified at this
 - Object: User Roles
 - Validity: Permissions must restrict unauthorized operations.
 
+**FR-21 – Laboratory User Management**
+- Condition: When an administrator creates a laboratory account.
+- System: DentiFlow
+- Priority: Must Have (M)
+- Requirement: The system shall register laboratory users.
+- Object: Laboratory User
+- Validity: Each user must store personal information, assigned role, and account status.
+
+**FR-22 – Case Status History**
+- Condition: When a dental case changes status.
+- System: DentiFlow
+- Priority: Must Have (M)
+- Requirement: The system shall record case status history.
+- Object: Case Status History
+- Validity: Each status change must store the responsible user and timestamp.
+
 **FR-23 – Workflow Stage Configuration**
 - Condition: When a lab manager configures the laboratory's workflow.
 - System: DentiFlow
 - Priority: Must Have (M)
-- Requirement: The system shall allow laboratory managers to configure the sequence of production workflow stages for their laboratory.
+- Requirement: The system shall define the sequence of production workflow stages.
 - Object: Workflow Stages
 - Validity: Each laboratory's configured stage sequence must remain independent from other laboratories.
 
@@ -161,7 +177,7 @@ No user group is assumed to have specific accessibility needs identified at this
 - Condition: When an authorized user requests a case file.
 - System: DentiFlow
 - Priority: Must Have (M)
-- Requirement: The system shall allow authorized users to download files attached to a dental case.
+- Requirement: The system shall provide authorized users with the ability to download files attached to a dental case.
 - Object: Digital Case Files
 - Validity: Only users associated with the case may download its files.
 ---
