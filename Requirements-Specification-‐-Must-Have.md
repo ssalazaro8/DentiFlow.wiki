@@ -116,7 +116,7 @@ DentiFlow
 Must Have (M)
 
 **Requirement**
-The system **shall** maintain patient records associated with dental cases.
+The system **shall** record patient records associated with dental cases.
 
 **Object**
 Patient Records
