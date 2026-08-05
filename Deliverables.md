@@ -131,7 +131,6 @@ No user group is assumed to have specific accessibility needs identified at this
 - Requirement: The system shall maintain patient records associated with dental cases.
 - Object: Patient Records
 - Validity: Each patient must link to one or more dental cases.
-- *(🔧 Se elimina el duplicado que tenías también en Should Have — este requisito vive solo aquí, en Must Have.)*
 
 **FR-15 – Authentication**
 - Condition: When users request access to the application.
