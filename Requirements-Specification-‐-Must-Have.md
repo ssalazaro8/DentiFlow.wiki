@@ -222,7 +222,7 @@ DentiFlow
 Must Have (M)
 
 **Requirement**  
-The system shall define the sequence of production workflow stages.
+The system **shall** store production workflow stage configurations.
 
 **Object**  
 Workflow Stages
@@ -244,7 +244,7 @@ DentiFlow
 Must Have (M)
 
 **Requirement**  
-The system shall provide authorized users with the ability to download files attached to a dental case.
+The system **shall** retrieve digital case files.
 
 **Object**  
 Digital Case Files
