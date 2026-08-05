@@ -165,3 +165,113 @@ Analytics
 
 **Validity**
 Analytics must compute from production and operational data.
+
+
+## FR-25 – Case Search
+
+**Condition**  
+When a user searches for a dental case.
+
+**System**  
+DentiFlow
+
+**Priority**  
+Should Have (S)
+
+**Requirement**  
+The system **should** search dental cases.
+
+**Object**  
+Dental Cases
+
+**Validity**  
+Search results must match the specified search criteria.
+
+---
+
+## FR-26 – Case Filtering
+
+**Condition**  
+When a user filters dental cases.
+
+**System**  
+DentiFlow
+
+**Priority**  
+Should Have (S)
+
+**Requirement**  
+The system **should** filter dental cases.
+
+**Object**  
+Dental Cases
+
+**Validity**  
+Filtered results must satisfy the selected criteria.
+
+---
+
+## FR-27 – Delivery Registration
+
+**Condition**  
+When a completed dental case is delivered.
+
+**System**  
+DentiFlow
+
+**Priority**  
+Should Have (S)
+
+**Requirement**  
+The system **should** record dental case deliveries.
+
+**Object**  
+Case Deliveries
+
+**Validity**  
+Each delivery must store the delivery date and destination clinic.
+
+---
+
+## FR-28 – Inventory Alerts
+
+**Condition**  
+When a material reaches its minimum stock level.
+
+**System**  
+DentiFlow
+
+**Priority**  
+Should Have (S)
+
+**Requirement**  
+The system **should** notify users about low inventory levels.
+
+**Object**  
+Inventory Alerts
+
+**Validity**  
+Notifications must identify the affected material.
+
+---
+
+## FR-29 – Technician Workload
+
+**Condition**  
+When a laboratory manager reviews technician assignments.
+
+**System**  
+DentiFlow
+
+**Priority**  
+Should Have (S)
+
+**Requirement**  
+The system **should** display technician workload.
+
+**Object**  
+Technician Workload
+
+**Validity**  
+Displayed workload must reflect active dental case assignments.
+
