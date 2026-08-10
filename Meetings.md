@@ -1,15 +1,313 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Weekly Reports — DentiFlow (Sprint 1)</h1>
-<h2>Weekly Report (22/07 - 28/07)</h2>
+<h1>Weekly Report (22/07 - 28/07) — DentiFlow, Sprint 1</h1>
 
-Team Member | 1. Tasks Completed Last Week | 2. Problems or Blockers | 3. Plan for This Week
--- | -- | -- | --
-Samuel Salazar | • Led the sprint planning session and coordinated the overall project organization.<br>• Defined and prioritized the Product Backlog.<br>• Prepared the Product Requirements Specification.<br>• Organized the GitHub Project and Wiki structure.<br>• Coordinated the technical planning for the MVP. | No critical technical issues identified. Main challenge: keeping the MVP scope focused on the highest business value features for dental laboratories within the available development time. | • Complete the Software Requirements Specification (SRS).<br>• Finalize the Product Requirements documentation.<br>• Complete the Vision Board.<br>• Coordinate the design of the database model and software architecture.<br>• Configure the development environment.
-Daniel Villegas | • Participated in the definition and validation of product requirements.<br>• Contributed to backlog refinement.<br>• Collaborated in planning activities. | No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value. | • Support the design of the first UI wireframes.<br>• Contribute to the definition of the software architecture.<br>• Begin implementing core MVP functionalities.
-Santiago Meneses | • Supported the requirements analysis.<br>• Participated in sprint planning.<br>• Reviewed project documentation. | No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value. | • Support the database model design.<br>• Contribute to the Vision Board completion.<br>• Help configure the development environment.
-Juan Fernando Duque | • Collaborated in planning activities.<br>• Reviewed project documentation.<br>• Supported project organization. | No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value. | • Support the first UI wireframes.<br>• Contribute to the SRS documentation.<br>• Help begin implementation of core MVP functionalities.
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Led the sprint planning session and coordinated the overall project organization.</li>
+          <li>Defined and prioritized the Product Backlog.</li>
+          <li>Prepared the Product Requirements Specification.</li>
+          <li>Organized the GitHub Project and Wiki structure.</li>
+          <li>Coordinated the technical planning for the MVP.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main challenge: keeping the MVP scope focused on the highest business value features for dental laboratories within the available development time.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Complete the Software Requirements Specification (SRS).</li>
+          <li>Finalize the Product Requirements documentation.</li>
+          <li>Complete the Vision Board.</li>
+          <li>Coordinate the design of the database model and software architecture.</li>
+          <li>Configure the development environment.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Participated in the definition and validation of product requirements.</li>
+          <li>Contributed to backlog refinement.</li>
+          <li>Collaborated in planning activities.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Support the design of the first UI wireframes.</li>
+          <li>Contribute to the definition of the software architecture.</li>
+          <li>Begin implementing core MVP functionalities.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Supported the requirements analysis.</li>
+          <li>Participated in sprint planning.</li>
+          <li>Reviewed project documentation.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Support the database model design.</li>
+          <li>Contribute to the Vision Board completion.</li>
+          <li>Help configure the development environment.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Collaborated in planning activities.</li>
+          <li>Reviewed project documentation.</li>
+          <li>Supported project organization.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Support the first UI wireframes.</li>
+          <li>Contribute to the SRS documentation.</li>
+          <li>Help begin implementation of core MVP functionalities.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+
+<h1>Weekly Report (29/07 - 04/08) — DentiFlow, Sprint 1</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Coordinated the definition of the technology stack (Django, MVT pattern, Bootstrap, SQLite).</li>
+          <li>Led the design of the software architecture following Django's MVT pattern.</li>
+          <li>Coordinated the organization of the project structure (apps, folders, templates, static and config files).</li>
+          <li>Continued refining the Product Backlog and validating the MVP scope.</li>
+          <li>Defined the first implementation priorities for Sprint 1.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start to avoid future refactoring, and prioritizing usability over visual complexity in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Finish organizing the Django project structure.</li>
+          <li>Coordinate the creation of the first Django applications.</li>
+          <li>Review the repository structure with the team before adding more modules.</li>
+          <li>Follow up on the first CRUD module implementation for the MVP.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Participated in defining the technology stack.</li>
+          <li>Contributed to the initial discussions on the first UI proposal for the MVP.</li>
+          <li>Helped refine the Product Backlog.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Prepare low-fidelity UI mockups.</li>
+          <li>Support the base layout using Bootstrap.</li>
+          <li>Contribute to the first CRUD module implementation.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Supported the design of the software architecture (MVT pattern).</li>
+          <li>Helped organize the project structure and configuration files.</li>
+          <li>Participated in validating the MVP scope.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Design the initial database models.</li>
+          <li>Configure URLs, templates and static resources.</li>
+          <li>Support the first CRUD module implementation.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Participated in the discussions on the technology stack and architecture.</li>
+          <li>Contributed to organizing the project structure.</li>
+          <li>Supported the initial UI proposal discussions.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Create the first Django applications.</li>
+          <li>Support the base layout using Bootstrap.</li>
+          <li>Help configure URLs, templates and static resources.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+<h1>Weekly Report (05/08 - 11/08) — DentiFlow, Sprint 1</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-01 – Dental Case Management</strong>.</li>
+          <li>Implemented <strong>FR-02 – Digital Case Files Management</strong>.</li>
+          <li>Developed and completed both requirements in a dedicated branch.</li>
+          <li>Implemented the functionality required for dental case management and digital case file handling.</li>
+          <li>Coordinated with the team to maintain consistency between the different Sprint 1 implementations.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to the implementation of the requirements and the separation of responsibilities between the different modules and team members. These challenges were discussed and resolved through team coordination and clearer responsibility distribution. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branch into the shared development branch.</li>
+          <li>Integrate the dental case management and digital file functionality with the other Sprint 1 requirements.</li>
+          <li>Test the complete workflow after integration.</li>
+          <li>Resolve any merge conflicts or integration issues that may arise.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-03 – Production Workflow Management</strong>.</li>
+          <li>Implemented <strong>FR-05 – Material Inventory Management</strong>.</li>
+          <li>Developed and completed both requirements in a dedicated branch.</li>
+          <li>Implemented the functionality required for tracking production workflow and managing material inventory.</li>
+          <li>Coordinated with the team to ensure compatibility with the other completed requirements.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to defining the separation of responsibilities and ensuring that the production and inventory logic remained independent from the other modules. The team resolved these issues through coordination and clearer responsibility boundaries. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branches with the development branch.</li>
+          <li>Verify that production workflow and material inventory work correctly with the other Sprint 1 modules.</li>
+          <li>Perform integration testing after the merge.</li>
+          <li>Address any conflicts or adjustments required during integration.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-04 – Dental Clinic Management</strong>.</li>
+          <li>Implemented <strong>FR-16 – User Roles</strong>.</li>
+          <li>Developed and completed both requirements in a dedicated branch.</li>
+          <li>Implemented the functionality required for dental clinic management and role-based user access.</li>
+          <li>Coordinated with the team to maintain consistency with the other Sprint 1 implementations.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to implementation decisions and the separation of responsibilities between the different requirements. The team addressed these difficulties by clarifying module responsibilities and coordinating the implementation process. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branches with the development branch.</li>
+          <li>Verify the integration of dental clinic management and user roles with the other modules.</li>
+          <li>Perform integration and functional testing.</li>
+          <li>Resolve any conflicts identified during the merge process.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-15 – Authentication</strong>.</li>
+          <li>Implemented <strong>FR-08 – Laboratory Search</strong>.</li>
+          <li>Developed and completed both requirements in a dedicated branch.</li>
+          <li>Implemented the functionality required for user authentication and laboratory search/access.</li>
+          <li>Coordinated with the team to ensure the implementation could be integrated with the other completed requirements.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to the implementation of the requirements and the separation of responsibilities between team members. These were overcome through communication, task coordination, and clearer definition of each module's responsibilities. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branches with the development branch.</li>
+          <li>Verify that authentication and laboratory search work correctly after integration.</li>
+          <li>Support the team during integration testing.</li>
+          <li>Resolve any merge conflicts or compatibility issues that may appear.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
