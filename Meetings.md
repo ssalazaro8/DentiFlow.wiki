@@ -1,5 +1,3 @@
-
-
 <h1>Weekly Report (22/07 - 28/07) — DentiFlow, Sprint 1</h1>
 
 <table>
@@ -11,9 +9,10 @@
       <th style="width:28%;">3. Plan for This Week</th>
     </tr>
   </thead>
+
   <tbody>
     <tr>
-      <td class="member">Samuel Salazar</td>
+      <td><strong>Samuel Salazar</strong></td>
       <td>
         <ul>
           <li>Led the sprint planning session and coordinated the overall project organization.</li>
@@ -24,7 +23,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main challenge: keeping the MVP scope focused on the highest business value features for dental laboratories within the available development time.</span>
+        No critical technical issues identified. Main challenge: keeping the MVP scope focused on the highest business value features for dental laboratories within the available development time.
       </td>
       <td>
         <ul>
@@ -36,8 +35,9 @@
         </ul>
       </td>
     </tr>
+
     <tr>
-      <td class="member">Daniel Villegas</td>
+      <td><strong>Daniel Villegas</strong></td>
       <td>
         <ul>
           <li>Participated in the definition and validation of product requirements.</li>
@@ -46,7 +46,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.</span>
+        No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.
       </td>
       <td>
         <ul>
@@ -56,8 +56,9 @@
         </ul>
       </td>
     </tr>
+
     <tr>
-      <td class="member">Santiago Meneses</td>
+      <td><strong>Santiago Meneses</strong></td>
       <td>
         <ul>
           <li>Supported the requirements analysis.</li>
@@ -66,7 +67,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.</span>
+        No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.
       </td>
       <td>
         <ul>
@@ -76,8 +77,9 @@
         </ul>
       </td>
     </tr>
+
     <tr>
-      <td class="member">Juan Fernando Duque</td>
+      <td><strong>Juan Fernando Duque</strong></td>
       <td>
         <ul>
           <li>Collaborated in planning activities.</li>
@@ -86,7 +88,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.</span>
+        No critical technical issues identified. Main challenge: maintaining a clear MVP scope focused on business value.
       </td>
       <td>
         <ul>
@@ -99,13 +101,9 @@
   </tbody>
 </table>
 
-
-
-
-
-
-
-
+<br>
+<hr>
+<br>
 
 <h1>Weekly Report (29/07 - 04/08) — DentiFlow, Sprint 1</h1>
 
@@ -118,9 +116,10 @@
       <th style="width:28%;">3. Plan for This Week</th>
     </tr>
   </thead>
+
   <tbody>
     <tr>
-      <td class="member">Samuel Salazar</td>
+      <td><strong>Samuel Salazar</strong></td>
       <td>
         <ul>
           <li>Coordinated the definition of the technology stack (Django, MVT pattern, Bootstrap, SQLite).</li>
@@ -131,7 +130,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start to avoid future refactoring, and prioritizing usability over visual complexity in the first UI mockups.</span>
+        No critical technical issues identified. Main considerations: keeping a clean project structure from the start to avoid future refactoring, and prioritizing usability over visual complexity in the first UI mockups.
       </td>
       <td>
         <ul>
@@ -142,8 +141,9 @@
         </ul>
       </td>
     </tr>
+
     <tr>
-      <td class="member">Daniel Villegas</td>
+      <td><strong>Daniel Villegas</strong></td>
       <td>
         <ul>
           <li>Participated in defining the technology stack.</li>
@@ -152,7 +152,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+        No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.
       </td>
       <td>
         <ul>
@@ -162,8 +162,9 @@
         </ul>
       </td>
     </tr>
+
     <tr>
-      <td class="member">Santiago Meneses</td>
+      <td><strong>Santiago Meneses</strong></td>
       <td>
         <ul>
           <li>Supported the design of the software architecture (MVT pattern).</li>
@@ -172,7 +173,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+        No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.
       </td>
       <td>
         <ul>
@@ -182,8 +183,9 @@
         </ul>
       </td>
     </tr>
+
     <tr>
-      <td class="member">Juan Fernando Duque</td>
+      <td><strong>Juan Fernando Duque</strong></td>
       <td>
         <ul>
           <li>Participated in the discussions on the technology stack and architecture.</li>
@@ -192,7 +194,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.</span>
+        No critical technical issues identified. Main considerations: keeping a clean project structure from the start, and prioritizing usability in the first UI mockups.
       </td>
       <td>
         <ul>
@@ -205,9 +207,9 @@
   </tbody>
 </table>
 
-
-
-
+<br>
+<hr>
+<br>
 
 <h1>Weekly Report (05/08 - 11/08) — DentiFlow, Sprint 1</h1>
 
@@ -220,10 +222,10 @@
       <th style="width:28%;">3. Plan for This Week</th>
     </tr>
   </thead>
-  <tbody>
 
+  <tbody>
     <tr>
-      <td class="member">Samuel Salazar</td>
+      <td><strong>Samuel Salazar</strong></td>
       <td>
         <ul>
           <li>Implemented <strong>FR-01 – Dental Case Management</strong>.</li>
@@ -234,9 +236,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">
-          Initial difficulties were related to the implementation of the requirements and the separation of responsibilities between the different modules and team members. These challenges were discussed and resolved through team coordination and clearer responsibility distribution. No critical blockers remain.
-        </span>
+        Initial difficulties were related to the implementation of the requirements and the separation of responsibilities between the different modules and team members. These challenges were discussed and resolved through team coordination and clearer responsibility distribution. No critical blockers remain.
       </td>
       <td>
         <ul>
@@ -249,7 +249,7 @@
     </tr>
 
     <tr>
-      <td class="member">Daniel Villegas</td>
+      <td><strong>Daniel Villegas</strong></td>
       <td>
         <ul>
           <li>Implemented <strong>FR-16 – User Roles</strong>.</li>
@@ -260,9 +260,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">
-          Initial difficulties were related to defining the separation of responsibilities and ensuring that the role management implementation remained independent from the other modules. The team resolved these issues through coordination and clearer responsibility boundaries. No critical blockers remain.
-        </span>
+        Initial difficulties were related to defining the separation of responsibilities and ensuring that the role management implementation remained independent from the other modules. The team resolved these issues through coordination and clearer responsibility boundaries. No critical blockers remain.
       </td>
       <td>
         <ul>
@@ -275,7 +273,7 @@
     </tr>
 
     <tr>
-      <td class="member">Santiago Meneses</td>
+      <td><strong>Santiago Meneses</strong></td>
       <td>
         <ul>
           <li>Implemented <strong>FR-04 – Dental Clinic Management</strong>.</li>
@@ -286,9 +284,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">
-          Initial difficulties were related to implementation decisions and the separation of responsibilities between the different requirements. The team addressed these difficulties by clarifying module responsibilities and coordinating the implementation process. No critical blockers remain.
-        </span>
+        Initial difficulties were related to implementation decisions and the separation of responsibilities between the different requirements. The team addressed these difficulties by clarifying module responsibilities and coordinating the implementation process. No critical blockers remain.
       </td>
       <td>
         <ul>
@@ -301,7 +297,7 @@
     </tr>
 
     <tr>
-      <td class="member">Juan Fernando Duque</td>
+      <td><strong>Juan Fernando Duque</strong></td>
       <td>
         <ul>
           <li>Implemented <strong>FR-08 – Laboratory Search</strong>.</li>
@@ -312,9 +308,7 @@
         </ul>
       </td>
       <td>
-        <span class="no-issues">
-          Initial difficulties were related to the implementation of the requirement and the separation of responsibilities between team members. These were overcome through communication, task coordination, and clearer definition of each module's responsibilities. No critical blockers remain.
-        </span>
+        Initial difficulties were related to the implementation of the requirement and the separation of responsibilities between team members. These were overcome through communication, task coordination, and clearer definition of each module's responsibilities. No critical blockers remain.
       </td>
       <td>
         <ul>
@@ -325,10 +319,5 @@
         </ul>
       </td>
     </tr>
-
   </tbody>
 </table>
-
-
-</body>
-</html>
