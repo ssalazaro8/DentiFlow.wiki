@@ -205,5 +205,130 @@
   </tbody>
 </table>
 
+
+
+
+
+<h1>Weekly Report (05/08 - 11/08) — DentiFlow, Sprint 1</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-01 – Dental Case Management</strong>.</li>
+          <li>Implemented <strong>FR-02 – Digital Case Files Management</strong>.</li>
+          <li>Developed and completed both requirements in a dedicated branch.</li>
+          <li>Implemented the functionality required for dental case management and digital case file handling.</li>
+          <li>Coordinated with the team to maintain consistency between the different Sprint 1 implementations.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to the implementation of the requirements and the separation of responsibilities between the different modules and team members. These challenges were discussed and resolved through team coordination and clearer responsibility distribution. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branch into the shared development branch.</li>
+          <li>Integrate the dental case management and digital file functionality with the other Sprint 1 requirements.</li>
+          <li>Test the complete workflow after integration.</li>
+          <li>Resolve any merge conflicts or integration issues that may arise.</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-16 – User Roles</strong>.</li>
+          <li>Developed and completed the requirement in a dedicated branch.</li>
+          <li>Implemented the functionality related to role management and user access.</li>
+          <li>Validated the implementation according to the Sprint 1 requirement definition.</li>
+          <li>Coordinated with the team to ensure compatibility with the other completed requirements.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to defining the separation of responsibilities and ensuring that the role management implementation remained independent from the other modules. The team resolved these issues through coordination and clearer responsibility boundaries. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branch with the development branch.</li>
+          <li>Verify that user roles work correctly with the other Sprint 1 modules.</li>
+          <li>Perform integration testing after the merge.</li>
+          <li>Address any conflicts or adjustments required during integration.</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-04 – Dental Clinic Management</strong>.</li>
+          <li>Developed and completed the requirement in a dedicated branch.</li>
+          <li>Implemented the functionality required for dental clinic management.</li>
+          <li>Validated the implementation against the defined Sprint 1 requirement.</li>
+          <li>Coordinated with the team to maintain consistency with the other Sprint 1 implementations.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to implementation decisions and the separation of responsibilities between the different requirements. The team addressed these difficulties by clarifying module responsibilities and coordinating the implementation process. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branch with the development branch.</li>
+          <li>Verify the integration of dental clinic management with the other modules.</li>
+          <li>Perform integration and functional testing.</li>
+          <li>Resolve any conflicts identified during the merge process.</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Implemented <strong>FR-08 – Laboratory Search</strong>.</li>
+          <li>Developed and completed the requirement in a dedicated branch.</li>
+          <li>Implemented the functionality required to search and access laboratory information.</li>
+          <li>Validated the implementation according to the Sprint 1 requirement definition.</li>
+          <li>Coordinated with the team to ensure the implementation could be integrated with the other completed requirements.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">
+          Initial difficulties were related to the implementation of the requirement and the separation of responsibilities between team members. These were overcome through communication, task coordination, and clearer definition of each module's responsibilities. No critical blockers remain.
+        </span>
+      </td>
+      <td>
+        <ul>
+          <li>Merge the completed feature branch with the development branch.</li>
+          <li>Verify that laboratory search works correctly after integration.</li>
+          <li>Support the team during integration testing.</li>
+          <li>Resolve any merge conflicts or compatibility issues that may appear.</li>
+        </ul>
+      </td>
+    </tr>
+
+  </tbody>
+</table>
+
+
 </body>
 </html>
