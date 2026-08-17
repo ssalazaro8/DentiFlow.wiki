@@ -311,3 +311,89 @@
     </tr>
   </tbody>
 </table>
+
+
+<h1>Weekly Report (12/08 - 18/08) — DentiFlow, Sprint 2</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Reviewed and applied the corrections suggested by the professor on Sprint 1 deliverables.</li>
+          <li>Led the assignment of tasks and responsibilities for Sprint 2.</li>
+          <li>Coordinated the Sprint 2 planning session with the team.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Begin development of the assigned Sprint 2 requirements.</li>
+          <li>Follow up on the team's progress on the newly assigned tasks.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Reviewed the corrections suggested by the professor and applied the relevant adjustments.</li>
+          <li>Participated in the assignment of tasks for Sprint 2.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Begin development of the assigned Sprint 2 requirements.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Reviewed the corrections suggested by the professor and applied the relevant adjustments.</li>
+          <li>Participated in the assignment of tasks for Sprint 2.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Begin development of the assigned Sprint 2 requirements.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Reviewed the corrections suggested by the professor and applied the relevant adjustments.</li>
+          <li>Participated in the assignment of tasks for Sprint 2.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Begin development of the assigned Sprint 2 requirements.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
