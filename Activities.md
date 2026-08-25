@@ -48,3 +48,9 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 >
 > Actualmente, el proyecto se encuentra en la etapa de diseño y definición de su arquitectura, con las funcionalidades principales ya priorizadas y la preparación para el desarrollo de un MVP que sentará las bases de una plataforma SaaS escalable para la industria odontológica.
 
+
+<img width="502" height="329" alt="DiagramaComponentes" src="https://github.com/user-attachments/assets/b1ebf930-4905-41f3-a78b-0afb5a71186e" />
+
+
+
+
