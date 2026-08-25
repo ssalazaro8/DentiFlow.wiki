@@ -397,3 +397,89 @@
     </tr>
   </tbody>
 </table>
+
+<h1>Weekly Report (19/08 - 25/08) — DentiFlow, Sprint 2</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Assumed leadership of Sprint 2 planning and team coordination.</li>
+          <li>Initiated development of assigned Sprint 2 requirements.</li>
+          <li>Followed up on team progress and task distribution for the current sprint.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue development and refinement of assigned Sprint 2 requirements.</li>
+          <li>Coordinate technical alignment across the team for Sprint 2 deliverables.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Initiated development of assigned Sprint 2 requirements.</li>
+          <li>Collaborated in technical setup and initial implementation tasks for Sprint 2.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue implementation of assigned Sprint 2 functional requirements.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Initiated development of assigned Sprint 2 requirements.</li>
+          <li>Participated in initial code implementation and repository updates.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue development of assigned Sprint 2 functional requirements.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Initiated development of assigned Sprint 2 requirements.</li>
+          <li>Participated in initial feature implementations for Sprint 2.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue development of assigned Sprint 2 requirements.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
