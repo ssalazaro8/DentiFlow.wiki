@@ -53,6 +53,10 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 # Diagrama de Componentes - Borrador
 <img width="502" height="329" alt="DiagramaComponentes" src="https://github.com/user-attachments/assets/b1ebf930-4905-41f3-a78b-0afb5a71186e" />
 
+# Diagrama de Entidad-Relación - Borrador
+<img width="732" height="606" alt="DiagramaEntidadRelación drawio" src="https://github.com/user-attachments/assets/0784682a-3d83-4231-b458-a2ccbfbdf2f6" />
+
+
 
 
 
