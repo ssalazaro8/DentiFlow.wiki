@@ -483,3 +483,94 @@
   </tbody>
 </table>
 
+<h1>Weekly Report (26/08 - 01/09) — DentiFlow, Sprint 2</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Met with the team to review progress on the Backlog, component model, data model, deployment model, and code repository.</li>
+          <li>Discussed how each artifact should be structured and documented ahead of the professor's follow-up session.</li>
+          <li>Helped define the process and steps the team will follow to prepare Sprint 2 deliverables.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue implementing assigned Sprint 2 functional requirements.</li>
+          <li>Prepare the required artifacts (Backlog, component model, data model, deployment model, repository) for the professor's follow-up session.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Met with the team to review progress on the Backlog, component model, data model, deployment model, and code repository.</li>
+          <li>Discussed how each artifact should be structured and documented ahead of the professor's follow-up session.</li>
+          <li>Helped define the process and steps the team will follow to prepare Sprint 2 deliverables.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue implementing assigned Sprint 2 functional requirements.</li>
+          <li>Prepare the required artifacts (Backlog, component model, data model, deployment model, repository) for the professor's follow-up session.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Met with the team to review progress on the Backlog, component model, data model, deployment model, and code repository.</li>
+          <li>Discussed how each artifact should be structured and documented ahead of the professor's follow-up session.</li>
+          <li>Helped define the process and steps the team will follow to prepare Sprint 2 deliverables.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue implementing assigned Sprint 2 functional requirements.</li>
+          <li>Prepare the required artifacts (Backlog, component model, data model, deployment model, repository) for the professor's follow-up session.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Met with the team to review progress on the Backlog, component model, data model, deployment model, and code repository.</li>
+          <li>Discussed how each artifact should be structured and documented ahead of the professor's follow-up session.</li>
+          <li>Helped define the process and steps the team will follow to prepare Sprint 2 deliverables.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">No issues encountered this week.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue implementing assigned Sprint 2 functional requirements.</li>
+          <li>Prepare the required artifacts (Backlog, component model, data model, deployment model, repository) for the professor's follow-up session.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
