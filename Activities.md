@@ -58,6 +58,10 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 
 https://lucid.app/lucidchart/fcfd290f-d2a2-4675-a4b7-13665a63c390/edit?invitationId=inv_7a6a700c-7ce3-4761-a0c8-f7e98b3e0cd4&page=page1#
 
+---
+
+# Diagrama de Despliegue
+<img width="1716" height="846" alt="Diagrama_Despliegue_DentiFlow2 drawio (1)" src="https://github.com/user-attachments/assets/53fc69b4-0e3e-4cc9-a5cd-9ceb495dc968" />
 
 
 
