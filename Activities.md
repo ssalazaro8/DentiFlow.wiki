@@ -54,7 +54,7 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 <img width="1536" height="1024" alt="ChatGPT Image 1 sept 2026, 01_06_20 p m" src="https://github.com/user-attachments/assets/700dec5e-9866-4d1e-95a7-0837dfd0e814" />
 
 
-# Diagrama de Entidad-Relación - Borrador
+# Diagrama de Entidad-Relación 
 
 https://lucid.app/lucidchart/fcfd290f-d2a2-4675-a4b7-13665a63c390/edit?invitationId=inv_7a6a700c-7ce3-4761-a0c8-f7e98b3e0cd4&page=page1#
 
