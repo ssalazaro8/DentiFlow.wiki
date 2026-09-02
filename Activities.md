@@ -55,8 +55,8 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 
 
 # Diagrama de Entidad-Relación - Borrador
-<img width="732" height="606" alt="DiagramaEntidadRelación drawio" src="https://github.com/user-attachments/assets/0784682a-3d83-4231-b458-a2ccbfbdf2f6" />
 
+https://lucid.app/lucidchart/fcfd290f-d2a2-4675-a4b7-13665a63c390/edit?invitationId=inv_7a6a700c-7ce3-4761-a0c8-f7e98b3e0cd4&page=page1#
 
 
 
