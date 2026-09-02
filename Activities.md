@@ -50,7 +50,7 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 
 ---
 
-# Diagrama de Componentes - Borrador
+# Diagrama de Componentes
 <img width="1536" height="1024" alt="ChatGPT Image 1 sept 2026, 01_06_20 p m" src="https://github.com/user-attachments/assets/700dec5e-9866-4d1e-95a7-0837dfd0e814" />
 
 
