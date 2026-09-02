@@ -402,3 +402,7 @@ No user group is assumed to have specific accessibility needs identified at this
 
 - ** LINK DEL VIDEO ** 
 https://drive.google.com/drive/folders/1vcAfmTY0gtO0MD8VBH7oPdrurDiOuPEB?usp=sharing
+
+---
+** LINK DEL VIDEO Sprint2 ** 
+https://drive.google.com/file/d/1OJ8RxRVnxujF2Kqahw_cVDMYSScTN87d/view?usp=sharing
