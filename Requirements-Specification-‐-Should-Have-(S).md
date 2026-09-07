@@ -53,7 +53,7 @@ DentiFlow
 Should Have (S)
 
 **Requirement**
-The system **should** record technicians to dental cases.
+The system **should** link technicians to dental cases.
 
 **Object**
 Technician Assignment
@@ -179,7 +179,7 @@ DentiFlow
 Should Have (S)
 
 **Requirement**  
-The system **should** search dental cases.
+The system **should** allow users to search dental cases.
 
 **Object**  
 Dental Cases
