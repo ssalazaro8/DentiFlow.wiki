@@ -11,7 +11,7 @@ DentiFlow
 Must Have (M)
 
 **Requirement**
-The system **shall** register dental cases throughout their lifecycle.
+The system **shall**allow users to  register dental cases throughout their lifecycle.
 
 **Object**
 Dental Case
@@ -74,7 +74,7 @@ DentiFlow
 Must Have (M)
 
 **Requirement**
-The system **shall** register dental clinics.
+The system **shall** allow users to register dental clinics.
 
 **Object**
 Dental Clinic
@@ -95,7 +95,7 @@ DentiFlow
 Must Have (M)
 
 **Requirement**
-The system **shall** record laboratory inventory.
+The system **shall** allow users to record laboratory inventory.
 
 **Object**
 Inventory
@@ -121,7 +121,7 @@ Must Have (M)
 
 Requirement
 
-The system shall allow users to search and filter laboratories based on location, rating, services offered, and availability.
+The system shall allow users to search laboratories based on location, rating, services offered, and availability.
 
 Object
 
