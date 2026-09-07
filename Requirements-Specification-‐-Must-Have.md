@@ -11,7 +11,7 @@ DentiFlow
 Must Have (M)
 
 **Requirement**
-The system **shall**allow users to  register dental cases throughout their lifecycle.
+The system **shall** allow users to  register dental cases throughout their lifecycle.
 
 **Object**
 Dental Case
