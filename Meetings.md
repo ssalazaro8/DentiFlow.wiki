@@ -574,3 +574,90 @@
   </tbody>
 </table>
 
+<h1>Weekly Report (02/09 - 08/09) — DentiFlow, Sprint 2</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:14%;">Team Member</th>
+      <th style="width:29%;">1. Tasks Completed Last Week</th>
+      <th style="width:29%;">2. Problems or Blockers</th>
+      <th style="width:28%;">3. Plan for This Week</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="member">Samuel Salazar</td>
+      <td>
+        <ul>
+          <li>Worked on the implementation of the assigned Sprint 2 requirements.</li>
+          <li>Continued development of the corresponding functionalities.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">Integration issues arose while merging the different requirements developed by the team into the shared codebase.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue development of the assigned Sprint 2 requirements.</li>
+          <li>Work with the team to resolve the integration issues.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Daniel Villegas</td>
+      <td>
+        <ul>
+          <li>Worked on the implementation of the assigned Sprint 2 requirements.</li>
+          <li>Continued development of the corresponding functionalities.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">Integration issues arose while merging the different requirements developed by the team into the shared codebase.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue development of the assigned Sprint 2 requirements.</li>
+          <li>Work with the team to resolve the integration issues.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Santiago Meneses</td>
+      <td>
+        <ul>
+          <li>Worked on the implementation of the assigned Sprint 2 requirements.</li>
+          <li>Continued development of the corresponding functionalities.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">Integration issues arose while merging the different requirements developed by the team into the shared codebase.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue development of the assigned Sprint 2 requirements.</li>
+          <li>Work with the team to resolve the integration issues.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td class="member">Juan Fernando Duque</td>
+      <td>
+        <ul>
+          <li>Worked on the implementation of the assigned Sprint 2 requirements.</li>
+          <li>Continued development of the corresponding functionalities.</li>
+        </ul>
+      </td>
+      <td>
+        <span class="no-issues">Integration issues arose while merging the different requirements developed by the team into the shared codebase.</span>
+      </td>
+      <td>
+        <ul>
+          <li>Continue development of the assigned Sprint 2 requirements.</li>
+          <li>Work with the team to resolve the integration issues.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
