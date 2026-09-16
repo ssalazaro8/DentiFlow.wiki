@@ -661,3 +661,98 @@
   </tbody>
 </table>
 
+<h1>Weekly Report (09/09 - 15/09) — DentiFlow, Sprint 3</h1> 
+ 
+<table> 
+  <thead> 
+    <tr> 
+      <th style="width:14%;">Team Member</th> 
+      <th style="width:29%;">1. Tasks Completed Last Week</th> 
+      <th style="width:29%;">2. Problems or Blockers</th> 
+      <th style="width:28%;">3. Plan for This Week</th> 
+    </tr> 
+  </thead> 
+  <tbody> 
+    <tr> 
+      <td class="member">Samuel Salazar</td> 
+      <td> 
+        <ul> 
+          <li>Completed the remaining Sprint 2 activities and supported the final preparation of the sprint deliverables.</li> 
+          <li>Participated in the final review and delivery of Sprint 2.</li> 
+          <li>Reviewed the implemented functionalities and helped verify that the sprint requirements were properly addressed.</li> 
+        </ul> 
+      </td> 
+      <td> 
+        <span class="no-issues">Integration and synchronization issues appeared during the final stages of Sprint 2 while combining the team's work into the shared codebase. These issues were addressed through team coordination and additional testing.</span> 
+      </td> 
+      <td> 
+        <ul> 
+          <li>Begin development of the assigned Sprint 3 requirements.</li> 
+          <li>Coordinate the distribution and follow-up of Sprint 3 tasks.</li> 
+          <li>Review the team's progress and maintain alignment with the Sprint 3 objectives.</li> 
+        </ul> 
+      </td> 
+    </tr> 
+    <tr> 
+      <td class="member">Daniel Villegas</td> 
+      <td> 
+        <ul> 
+          <li>Completed the assigned Sprint 2 requirements.</li> 
+          <li>Participated in the final integration and testing activities before the sprint delivery.</li> 
+          <li>Supported the team during the final review of the Sprint 2 deliverables.</li> 
+        </ul> 
+      </td> 
+      <td> 
+        <span class="no-issues">Integration issues arose during the final merge of the different requirements into the shared codebase. The team worked together to identify and resolve the conflicts before the sprint delivery.</span> 
+      </td> 
+      <td> 
+        <ul> 
+          <li>Begin development of the assigned Sprint 3 requirements.</li> 
+          <li>Continue testing the implemented functionalities.</li> 
+          <li>Coordinate with the team to ensure compatibility between the new Sprint 3 modules.</li> 
+        </ul> 
+      </td> 
+    </tr> 
+    <tr> 
+      <td class="member">Santiago Meneses</td> 
+      <td> 
+        <ul> 
+          <li>Completed the assigned Sprint 2 requirements.</li> 
+          <li>Participated in the final integration and verification of the project.</li> 
+          <li>Supported the team in preparing and reviewing the Sprint 2 deliverables before submission.</li> 
+        </ul> 
+      </td> 
+      <td> 
+        <span class="no-issues">Some integration difficulties were encountered while combining the team's implementations into the shared codebase. These were addressed through communication, code review, and additional testing.</span> 
+      </td> 
+      <td> 
+        <ul> 
+          <li>Begin development of the assigned Sprint 3 requirements.</li> 
+          <li>Review the new requirements and define the implementation approach.</li> 
+          <li>Support the integration and testing of the new Sprint 3 functionalities.</li> 
+        </ul> 
+      </td> 
+    </tr> 
+    <tr> 
+      <td class="member">Juan Fernando Duque</td> 
+      <td> 
+        <ul> 
+          <li>Completed the assigned Sprint 2 requirements.</li> 
+          <li>Participated in the final testing and integration activities for the sprint delivery.</li> 
+          <li>Supported the final review of the implemented functionalities and Sprint 2 deliverables.</li> 
+        </ul> 
+      </td> 
+      <td> 
+        <span class="no-issues">Integration and synchronization issues appeared during the final stages of Sprint 2 while merging the team's implementations into the shared codebase. These were resolved through coordination and additional verification.</span> 
+      </td> 
+      <td> 
+        <ul> 
+          <li>Begin development of the assigned Sprint 3 requirements.</li> 
+          <li>Review the new Sprint 3 requirements and plan the corresponding implementation.</li> 
+          <li>Support integration testing and coordinate with the team during development.</li> 
+        </ul> 
+      </td> 
+    </tr> 
+  </tbody> 
+</table>
+
