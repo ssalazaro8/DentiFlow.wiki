@@ -756,3 +756,118 @@
   </tbody> 
 </table>
 
+<h1>Weekly Report (16/09 - 21/09) — DentiFlow, Sprint 3</h1>
+
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Tasks Completed Last Week</th>
+<th>Problems or Blockers</th>
+<th>Plan for This Week</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Samuel Salazar</strong></td>
+<td>
+<ul>
+<li>Continuó con la coordinación y seguimiento de las actividades correspondientes al Sprint 3.</li>
+<li>Realizó seguimiento a la integración de los módulos desarrollados durante los sprints anteriores.</li>
+<li>Apoyó la revisión general del estado del proyecto y la identificación de ajustes pendientes.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Se presentaron algunos ajustes de integración entre funcionalidades desarrolladas por los diferentes integrantes.</li>
+<li>Fue necesario revisar detalles pendientes antes de continuar con nuevas funcionalidades.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Continuar coordinando las actividades del Sprint 3.</li>
+<li>Dar seguimiento al avance de cada integrante.</li>
+<li>Apoyar la integración y revisión general de las funcionalidades del sistema.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Daniel Villegas</strong></td>
+<td>
+<ul>
+<li>Continuó trabajando en las funcionalidades asignadas para el Sprint 3.</li>
+<li>Realizó ajustes derivados de las pruebas e integración de los módulos desarrollados anteriormente.</li>
+<li>Apoyó las pruebas generales para verificar el correcto funcionamiento de las funcionalidades implementadas.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Algunos ajustes de integración y pruebas requirieron tiempo adicional.</li>
+<li>Se identificaron detalles menores que debían ser corregidos antes de considerar las funcionalidades completamente integradas.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Continuar con el desarrollo de las tareas asignadas del Sprint 3.</li>
+<li>Realizar pruebas de las funcionalidades implementadas.</li>
+<li>Corregir errores y apoyar la integración con los demás módulos del sistema.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Santiago Meneses</strong></td>
+<td>
+<ul>
+<li>Continuó con las actividades correspondientes al Sprint 3.</li>
+<li>Revisó los requerimientos y funcionalidades pendientes del proyecto.</li>
+<li>Apoyó la verificación del funcionamiento de las funcionalidades desarrolladas durante el sprint.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Se presentaron algunos detalles pendientes relacionados con la integración de las funcionalidades.</li>
+<li>Fue necesario realizar verificaciones adicionales para asegurar que los módulos funcionaran correctamente en conjunto.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Continuar con la implementación de las tareas asignadas.</li>
+<li>Realizar pruebas y correcciones sobre las funcionalidades desarrolladas.</li>
+<li>Apoyar la integración general del proyecto y la revisión de requerimientos.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Juan Fernando Duque</strong></td>
+<td>
+<ul>
+<li>Continuó con el desarrollo de las funcionalidades asignadas para el Sprint 3.</li>
+<li>Realizó pruebas y verificaciones sobre las funcionalidades implementadas.</li>
+<li>Apoyó la integración de los módulos y la identificación de posibles errores o ajustes necesarios.</li>
+<li>Revisó el estado de las tareas pendientes para continuar con el desarrollo del sprint.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Se presentaron algunos ajustes relacionados con la integración entre los diferentes módulos del sistema.</li>
+<li>Algunas funcionalidades requirieron pruebas adicionales y correcciones antes de continuar con nuevas tareas.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Continuar desarrollando las tareas asignadas dentro del Sprint 3.</li>
+<li>Realizar pruebas y corregir los errores encontrados.</li>
+<li>Continuar con la integración de las funcionalidades con el resto del sistema.</li>
+<li>Apoyar la preparación de las funcionalidades para la próxima revisión del sprint.</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+
