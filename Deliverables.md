@@ -124,13 +124,13 @@ No user group is assumed to have specific accessibility needs identified at this
 - Object: Inventory
 - Validity: Inventory quantities must reflect available stock at all times.
 
-**FR-08 – Patient Records**
-- Condition: When a dental case is created.
+**FR-08 – Laboratory Search**
+- Condition: When a clinic or dentist searches for a laboratory.
 - System: DentiFlow
 - Priority: Must Have (M)
-- Requirement: The system shall maintain patient records associated with dental cases.
-- Object: Patient Records
-- Validity: Each patient must link to one or more dental cases.
+- Requirement: The system shall allow users to search laboratories based on location, rating, services offered, and availability.
+- Object: Laboratory Search
+- Validity: Search results must display only laboratories that match the selected filters.
 
 **FR-15 – Authentication**
 - Condition: When users request access to the application.
@@ -398,11 +398,107 @@ No user group is assumed to have specific accessibility needs identified at this
 - **DR07** — All data belonging to a given laboratory tenant SHALL be logically separated (e.g., via tenant identifier scoping) from data belonging to any other tenant, at the database query level.
 
 - **DR08** — The database SHALL support automated daily backups with a defined recovery point objective (RPO) of 24 hours and be recoverable to a consistent state without loss of referential integrity between related entities.
----
 
-- ** LINK DEL VIDEO ** 
+### 3. Video
+
+**Deliverable 1 — Project definition and SRS**
+
 https://drive.google.com/drive/folders/1vcAfmTY0gtO0MD8VBH7oPdrurDiOuPEB?usp=sharing
+---
+
+# Deliverable 2
+## Solution Design + Functionality Preview
+
+### 1. Architecture & Data
+
+#### 1.1 Deployment Diagram
+
+<img width="1716" height="846" alt="Diagrama_Despliegue_DentiFlow2 drawio (1)" src="https://github.com/user-attachments/assets/53fc69b4-0e3e-4cc9-a5cd-9ceb495dc968" />
+
+The application runs as a single Django process that serves the rendered HTML
+directly to the browser. The nodes involved are:
+
+| Node | Technology |
+|---|---|
+| Client | Web browser (HTML5, Bootstrap 5.3.3) |
+| Application server | Django 5.2 over Python 3.11+ |
+| Database | SQLite 3 (development) |
+| File storage | Local file system, `media/` directory |
+
+#### 1.2 Component Diagram
+
+<img width="1536" height="1024" alt="ChatGPT Image 1 sept 2026, 01_06_20 p m" src="https://github.com/user-attachments/assets/700dec5e-9866-4d1e-95a7-0837dfd0e814" />
+
+DentiFlow is organized as a **modular monolith** under Django's
+Model-View-Template pattern. Each module separates its responsibilities into
+four layers: `models` (data definition), `selectors` (read queries),
+`services` (business logic and transactions) and `views` (presentation). The
+views never query the ORM directly: they call the services, and those delegate
+their reads to the selectors.
+
+| Module | Responsibility | Depends on |
+|---|---|---|
+| `accounts` | Authentication and user roles | — |
+| `clinics` | Dental clinic registry | — |
+| `laboratories` | Laboratory registry, search and authorized users | — |
+| `dental_cases` | Dental case lifecycle, attachments and production dashboard | `clinics`, `laboratories` |
+| `documents` | Digital files associated with a case | `dental_cases` |
+| `workflow` | Production stages, change history and stage configuration | `dental_cases`, `laboratories` |
+| `inventory` | Laboratory materials | — |
+| `users` | Laboratory personnel with role and account status | — |
+| `reports` | Operational reports over production data | `dental_cases`, `workflow`, `laboratories` |
+
+Access control is centralized in two modules, `dental_cases.permissions` and
+`laboratories.permissions`, so that every other module applies the same rule.
+
+#### 1.3 Data Model
+
+
+<img width="2267" height="1949" alt="DentiFlow - Modelo Entidad-Relación Completo (Sprint actual) (1)" src="https://github.com/user-attachments/assets/daf3dcbf-8a89-48a9-b736-f385d92f84f3" />
+
+The relational model is organized around four groups of entities:
+
+- **Identity and access:** `User`, `Role`, `UserRole`, and the membership
+  tables `ClinicUser` and `LaboratoryUser`.
+- **Actors:** `Clinic`, `Laboratory`, `Dentist` and `Technician`.
+- **Case lifecycle:** `DentalCase` as the central entity, with `CaseFile`
+  for its attachments, `CaseTechnician` for the assignment and `Workflow`
+  with `WorkflowStage` for its production progress.
+- **Support:** `Material` and `MaterialMovement` for inventory,
+  `Conversation`, `ConversationParticipant` and `Message` for communication,
+  and `Rating` and `Notification` for feedback and alerts.
+
+### 2. Mockups
+
+#### Login 
+<img src="https://github.com/user-attachments/assets/b1f3b89b-a527-42c5-9006-5a9a2ac26e16" width="600" style="max-width: 100%; height: auto;">
 
 ---
-** LINK DEL VIDEO Sprint2 ** 
+
+#### Registro Laboratorio
+<img src="https://github.com/user-attachments/assets/e3d593a8-16a0-4b05-a14d-32188083d690" width="600" style="max-width: 100%; height: auto;">
+
+---
+
+#### Registo Clinica
+<img src="https://github.com/user-attachments/assets/f74d304b-c518-4e1b-a57e-a66fedb8a3c5" width="600" style="max-width: 100%; height: auto;">
+
+--- 
+
+#### Vista Principal Laboratorio
+<img src="https://github.com/user-attachments/assets/e34526dc-876c-4176-af05-4c6a5d996c3a" width="600" style="max-width: 100%; height: auto;">
+
+---
+
+#### Vista Principal Clinica
+<img src="https://github.com/user-attachments/assets/a7b17bc5-6453-475a-b0a9-2ed6ee2f11fb" width="600" style="max-width: 100%; height: auto;">
+
+
+
+### 3. Video
+
+**Deliverable 2 — Solution Design + Functionality Preview**
+
 https://drive.google.com/file/d/1OJ8RxRVnxujF2Kqahw_cVDMYSScTN87d/view?usp=sharing
+
+
