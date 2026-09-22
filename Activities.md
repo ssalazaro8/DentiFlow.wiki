@@ -1,4 +1,8 @@
+## Product Vision Board
 
+<img width="2103" height="1154" alt="Product Vision Board - DentiFlow" src="https://github.com/user-attachments/assets/b642889c-ddf9-4cd5-b232-1a6ebd37f878" />
+
+---
 # Elevator Pitch – DentiFlow
 
 ## 1. Nombre del proyecto
