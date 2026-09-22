@@ -67,5 +67,61 @@ https://lucid.app/lucidchart/fcfd290f-d2a2-4675-a4b7-13665a63c390/edit?invitatio
 # Diagrama de Despliegue
 <img width="1716" height="846" alt="Diagrama_Despliegue_DentiFlow2 drawio (1)" src="https://github.com/user-attachments/assets/53fc69b4-0e3e-4cc9-a5cd-9ceb495dc968" />
 
+---
+
+## Identidad de Marca
+
+### Logo
+
+<img width="1169" height="873" alt="preview-screenshot" src="https://github.com/user-attachments/assets/e80e808e-33fd-442a-aa24-da453bcdc751" />
+
+
+El símbolo es un diente cuyo contorno funciona como barra de progreso: el
+tramo en gris representa las etapas pendientes y el tramo en teal las ya
+completadas. Un caso avanzando por el flujo de producción del laboratorio.
+
+La elección no es decorativa. El seguimiento de casos por etapas es la
+funcionalidad central de DentiFlow, y el símbolo la representa directamente.
+
+**Isotipo**
+
+<img width="1169" height="873" alt="preview-screenshot1" src="https://github.com/user-attachments/assets/feaa2644-5479-462e-8f61-db7318f020e1" />
+<img width="1169" height="873" alt="preview-screenshot3" src="https://github.com/user-attachments/assets/bad62873-c422-48b9-a8fc-6ed8517385e4" />
+
+
+El isotipo funciona de forma aislada cuando no hay espacio para el logotipo
+completo. Se incluye la
+versión sobre fondo oscuro, que es la que se aplica sobre el azul profundo
+de la barra de navegación.
+
+### Eslogan
+
+> **Cada caso, de principio a fin**
+
+Resume la propuesta de valor: la trazabilidad completa del caso desde que la
+clínica lo registra hasta que el laboratorio lo entrega. Es lo que
+diferencia a DentiFlow de la gestión dispersa por mensajería y planillas,
+donde nadie sabe con certeza en qué punto está un caso.
+
+### Paleta de colores
+
+<img width="1169" height="873" alt="preview-screenshot4" src="https://github.com/user-attachments/assets/f282ff70-28eb-4a5b-b8bb-79873cf62e82" />
+
+
+| Color | Código | Uso |
+|---|---|---|
+| Azul profundo | `#1B4965` | Barra de navegación, títulos, elementos estructurales |
+| Teal de flujo | `#2A9D8F` | Color de marca, acciones principales, progreso |
+| Ámbar de alerta | `#E9A23B` | Casos vencidos, alertas de inventario |
+| Gris neutro | `#F4F6F9` | Fondo de la aplicación |
+| Tinta | `#1A1A1A` | Texto principal |
+
+La paleta se construyó a partir de los colores de mockups. El azul profundo y el gris neutro son evoluciones de los
+tonos presentes en las plantillas actuales.
+
+El teal aporta la connotación clínica y de higiene asociada al sector, y el
+ámbar cubre los estados de advertencia sin recurrir al rojo, que se reserva
+para errores y desentonaba con el resto de la paleta.
+
 
 
