@@ -123,5 +123,8 @@ El teal aporta la connotación clínica y de higiene asociada al sector, y el
 ámbar cubre los estados de advertencia sin recurrir al rojo, que se reserva
 para errores y desentonaba con el resto de la paleta.
 
+### Autoevaluación de UX
+[DentiFlow](https://eafit-my.sharepoint.com/:x:/r/personal/jfduqueg1_eafit_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B4F63B532-C47B-4D33-8B82-25D526015F53%7D&file=DentiFlow_Autoevaluacion_UX.xlsx&action=default&mobileredirect=true&wdOrigin=WAC.EXCEL.HOME-BUTTON%2CAPPHOME-WEB.BANNER.UPLOAD&wdPreviousSession=1af1e15a-b99a-4568-ad0c-6f38c903be46&wdPreviousSessionSrc=AppHomeWeb&ct=1790098361952)
+
 
 
