@@ -54,18 +54,12 @@ Actualmente, DentiFlow se encuentra en la fase de definición y diseño. Ya se e
 
 ---
 
-# Diagrama de Componentes
-<img width="1536" height="1024" alt="ChatGPT Image 1 sept 2026, 01_06_20 p m" src="https://github.com/user-attachments/assets/700dec5e-9866-4d1e-95a7-0837dfd0e814" />
+# Diagrama de Componentes - Borrador
+<img width="502" height="329" alt="Componentes drawio" src="https://github.com/user-attachments/assets/2f29f136-b7d0-47fd-b808-4d6fc968de24" />
 
 
-# Diagrama de Entidad-Relación 
-
-https://lucid.app/lucidchart/fcfd290f-d2a2-4675-a4b7-13665a63c390/edit?invitationId=inv_7a6a700c-7ce3-4761-a0c8-f7e98b3e0cd4&page=page1#
-
----
-
-# Diagrama de Despliegue
-<img width="1716" height="846" alt="Diagrama_Despliegue_DentiFlow2 drawio (1)" src="https://github.com/user-attachments/assets/53fc69b4-0e3e-4cc9-a5cd-9ceb495dc968" />
+# Diagrama de Entidad Relación - Borrador 
+<img width="732" height="606" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/d1e6568f-d8e4-47f0-87a1-9a5b27cc69ae" />
 
 ---
 
@@ -126,5 +120,16 @@ para errores y desentonaba con el resto de la paleta.
 ### Autoevaluación de UX
 [DentiFlow](https://eafit-my.sharepoint.com/:x:/r/personal/jfduqueg1_eafit_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B4F63B532-C47B-4D33-8B82-25D526015F53%7D&file=DentiFlow_Autoevaluacion_UX.xlsx&action=default&mobileredirect=true&wdOrigin=WAC.EXCEL.HOME-BUTTON%2CAPPHOME-WEB.BANNER.UPLOAD&wdPreviousSession=1af1e15a-b99a-4568-ad0c-6f38c903be46&wdPreviousSessionSrc=AppHomeWeb&ct=1790098361952)
 
+# Actualización Diagramas
 
+## Diagrama de Componentes - Sprint3
+<img width="1182" height="532" alt="DentiFlow-DiagramaComponentes drawio" src="https://github.com/user-attachments/assets/a3a5b6ef-8156-470e-9739-27111c7c93c6" />
+
+
+## Diagrama de Entidad Relación - Sprint3
+<img width="1622" height="975" alt="DentiFlow-ModeloEntidadRelacion drawio" src="https://github.com/user-attachments/assets/123e4304-92de-47b1-8f0b-0d76236ca45b" />
+
+
+## Diagrama de Despliegue - Sprint3
+<img width="1716" height="770" alt="DentiFlow-DiagramaDespliegue drawio" src="https://github.com/user-attachments/assets/823968b4-9c55-47bd-902a-1a4f6e5e70a1" />
 
