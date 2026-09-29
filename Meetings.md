@@ -870,4 +870,106 @@
 </tbody>
 </table>
 
+<h1>Weekly Report (22/09 - 28/09) — DentiFlow, Sprint 3</h1>
+
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Tasks Completed Last Week</th>
+<th>Problems or Blockers</th>
+<th>Plan for This Week</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Samuel Salazar</strong></td>
+<td>
+<ul>
+<li>Revisión del estado del proyecto y de los requisitos pendientes del Sprint 3.</li>
+<li>No se avanzó en la codificación durante esta semana.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>El inicio de la implementación de los requisitos del Sprint 3 se retrasó.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Iniciar la codificación de los requisitos asignados, cada uno en su propia rama.</li>
+<li>Dar seguimiento al avance del equipo y coordinar la integración.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Daniel Villegas</strong></td>
+<td>
+<ul>
+<li>Revisión de los requisitos pendientes y planeación de las tareas del Sprint 3.</li>
+<li>No se avanzó en la codificación durante esta semana.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>El inicio de la implementación se retrasó.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Iniciar la implementación de los requisitos asignados en una rama independiente.</li>
+<li>Probar lo implementado antes de abrir el Pull Request.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Santiago Meneses</strong></td>
+<td>
+<ul>
+<li>Revisión de los requisitos pendientes y planeación de las tareas del Sprint 3.</li>
+<li>No se avanzó en la codificación durante esta semana.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>El inicio de la implementación se retrasó.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Iniciar la implementación de los requisitos asignados en una rama independiente.</li>
+<li>Apoyar la revisión de Pull Requests del equipo.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Juan Fernando Duque</strong></td>
+<td>
+<ul>
+<li>Revisión del repositorio y de la wiki para identificar los requisitos del SRS aún no implementados.</li>
+<li>Planeación de las tareas de la semana siguiente.</li>
+<li>No se avanzó en la codificación durante esta semana.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>El inicio de la implementación se retrasó.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Iniciar la codificación de los requisitos asignados en una rama independiente.</li>
+<li>Escribir pruebas y abrir un Pull Request hacia main.</li>
+<li>Apoyar la integración con el resto de los módulos.</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
+
 
