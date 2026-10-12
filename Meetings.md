@@ -1097,7 +1097,7 @@
 </td>
 <td>
 <ul>
-<li>No blockers this week.</li>
+<li>Due to our colleague Daniel's belated retrospective and his decision to step aside, an issue arose regarding the integration of final delivery requirements and the project's proper execution and synchronization for this sprint; nevertheless, we managed to overcome it.</li>
 </ul>
 </td>
 <td>
@@ -1109,6 +1109,8 @@
 </tr>
 
 
+
+<tr>
 <td><strong>Santiago Meneses</strong></td>
 <td>
 <ul>
@@ -1118,7 +1120,7 @@
 </td>
 <td>
 <ul>
-<li>No blockers this week.</li>
+<li>Due to our colleague Daniel's belated retrospective and his decision to step aside, an issue arose regarding the integration of final delivery requirements and the project's proper execution and synchronization for this sprint; nevertheless, we managed to overcome it.</li>
 </ul>
 </td>
 <td>
@@ -1138,12 +1140,12 @@
 </td>
 <td>
 <ul>
-<li>No blockers this week.</li>
+<li>Due to our colleague Daniel's belated retrospective and his decision to step aside, an issue arose regarding the integration of final delivery requirements and the project's proper execution and synchronization for this sprint; nevertheless, we managed to overcome it.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Due to our colleague Daniel's belated retrospective and his decision to step aside, an issue arose regarding the integration of final delivery requirements and the project's proper execution and synchronization for this sprint; nevertheless, we managed to overcome it.</li>
+<li>Support the final integration and testing of the functionalities.</li>
 </ul>
 </td>
 </tr>
