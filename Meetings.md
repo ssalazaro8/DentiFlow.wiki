@@ -773,22 +773,22 @@
 <td><strong>Samuel Salazar</strong></td>
 <td>
 <ul>
-<li>Continuó con la coordinación y seguimiento de las actividades correspondientes al Sprint 3.</li>
-<li>Realizó seguimiento a la integración de los módulos desarrollados durante los sprints anteriores.</li>
-<li>Apoyó la revisión general del estado del proyecto y la identificación de ajustes pendientes.</li>
+<li>Continued coordinating and following up on the Sprint 3 activities.</li>
+<li>Followed up on the integration of the modules developed in previous sprints.</li>
+<li>Supported the general review of the project status and the identification of pending adjustments.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Se presentaron algunos ajustes de integración entre funcionalidades desarrolladas por los diferentes integrantes.</li>
-<li>Fue necesario revisar detalles pendientes antes de continuar con nuevas funcionalidades.</li>
+<li>Some integration adjustments came up between functionalities developed by different team members.</li>
+<li>Pending details had to be reviewed before continuing with new functionalities.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Continuar coordinando las actividades del Sprint 3.</li>
-<li>Dar seguimiento al avance de cada integrante.</li>
-<li>Apoyar la integración y revisión general de las funcionalidades del sistema.</li>
+<li>Keep coordinating the Sprint 3 activities.</li>
+<li>Follow up on each team member's progress.</li>
+<li>Support the integration and general review of the system functionalities.</li>
 </ul>
 </td>
 </tr>
@@ -797,22 +797,22 @@
 <td><strong>Daniel Villegas</strong></td>
 <td>
 <ul>
-<li>Continuó trabajando en las funcionalidades asignadas para el Sprint 3.</li>
-<li>Realizó ajustes derivados de las pruebas e integración de los módulos desarrollados anteriormente.</li>
-<li>Apoyó las pruebas generales para verificar el correcto funcionamiento de las funcionalidades implementadas.</li>
+<li>Continued working on the functionalities assigned for Sprint 3.</li>
+<li>Made adjustments based on testing and integration of the previously developed modules.</li>
+<li>Supported general testing to verify that the implemented functionalities work correctly.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Algunos ajustes de integración y pruebas requirieron tiempo adicional.</li>
-<li>Se identificaron detalles menores que debían ser corregidos antes de considerar las funcionalidades completamente integradas.</li>
+<li>Some integration and testing adjustments required extra time.</li>
+<li>Minor details were identified that had to be fixed before considering the functionalities fully integrated.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Continuar con el desarrollo de las tareas asignadas del Sprint 3.</li>
-<li>Realizar pruebas de las funcionalidades implementadas.</li>
-<li>Corregir errores y apoyar la integración con los demás módulos del sistema.</li>
+<li>Continue developing the assigned Sprint 3 tasks.</li>
+<li>Test the implemented functionalities.</li>
+<li>Fix bugs and support the integration with the other system modules.</li>
 </ul>
 </td>
 </tr>
@@ -821,22 +821,22 @@
 <td><strong>Santiago Meneses</strong></td>
 <td>
 <ul>
-<li>Continuó con las actividades correspondientes al Sprint 3.</li>
-<li>Revisó los requerimientos y funcionalidades pendientes del proyecto.</li>
-<li>Apoyó la verificación del funcionamiento de las funcionalidades desarrolladas durante el sprint.</li>
+<li>Continued with the Sprint 3 activities.</li>
+<li>Reviewed the pending requirements and functionalities of the project.</li>
+<li>Helped verify that the functionalities developed during the sprint work correctly.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Se presentaron algunos detalles pendientes relacionados con la integración de las funcionalidades.</li>
-<li>Fue necesario realizar verificaciones adicionales para asegurar que los módulos funcionaran correctamente en conjunto.</li>
+<li>Some pending details related to the integration of the functionalities came up.</li>
+<li>Extra checks were needed to make sure the modules worked correctly together.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Continuar con la implementación de las tareas asignadas.</li>
-<li>Realizar pruebas y correcciones sobre las funcionalidades desarrolladas.</li>
-<li>Apoyar la integración general del proyecto y la revisión de requerimientos.</li>
+<li>Continue implementing the assigned tasks.</li>
+<li>Test and fix the developed functionalities.</li>
+<li>Support the overall project integration and the requirements review.</li>
 </ul>
 </td>
 </tr>
@@ -845,24 +845,24 @@
 <td><strong>Juan Fernando Duque</strong></td>
 <td>
 <ul>
-<li>Continuó con el desarrollo de las funcionalidades asignadas para el Sprint 3.</li>
-<li>Realizó pruebas y verificaciones sobre las funcionalidades implementadas.</li>
-<li>Apoyó la integración de los módulos y la identificación de posibles errores o ajustes necesarios.</li>
-<li>Revisó el estado de las tareas pendientes para continuar con el desarrollo del sprint.</li>
+<li>Continued developing the functionalities assigned for Sprint 3.</li>
+<li>Tested and verified the implemented functionalities.</li>
+<li>Supported the module integration and the identification of possible bugs or needed adjustments.</li>
+<li>Reviewed the status of pending tasks to continue with the sprint.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Se presentaron algunos ajustes relacionados con la integración entre los diferentes módulos del sistema.</li>
-<li>Algunas funcionalidades requirieron pruebas adicionales y correcciones antes de continuar con nuevas tareas.</li>
+<li>Some adjustments came up related to the integration between the different system modules.</li>
+<li>Some functionalities needed extra testing and fixes before moving on to new tasks.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Continuar desarrollando las tareas asignadas dentro del Sprint 3.</li>
-<li>Realizar pruebas y corregir los errores encontrados.</li>
-<li>Continuar con la integración de las funcionalidades con el resto del sistema.</li>
-<li>Apoyar la preparación de las funcionalidades para la próxima revisión del sprint.</li>
+<li>Continue developing the assigned Sprint 3 tasks.</li>
+<li>Test and fix the bugs found.</li>
+<li>Continue integrating the functionalities with the rest of the system.</li>
+<li>Help prepare the functionalities for the next sprint review.</li>
 </ul>
 </td>
 </tr>
@@ -887,19 +887,19 @@
 <td><strong>Samuel Salazar</strong></td>
 <td>
 <ul>
-<li>Revisión del estado del proyecto y de los requisitos pendientes del Sprint 3.</li>
-<li>No se avanzó en la codificación durante esta semana.</li>
+<li>Reviewed the project status and the pending Sprint 3 requirements.</li>
+<li>No coding progress was made this week.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>El inicio de la implementación de los requisitos del Sprint 3 se retrasó.</li>
+<li>The start of the Sprint 3 requirements implementation was delayed.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Iniciar la codificación de los requisitos asignados, cada uno en su propia rama.</li>
-<li>Dar seguimiento al avance del equipo y coordinar la integración.</li>
+<li>Start coding the assigned requirements, each one in its own branch.</li>
+<li>Follow up on the team's progress and coordinate the integration.</li>
 </ul>
 </td>
 </tr>
@@ -908,19 +908,19 @@
 <td><strong>Daniel Villegas</strong></td>
 <td>
 <ul>
-<li>Revisión de los requisitos pendientes y planeación de las tareas del Sprint 3.</li>
-<li>No se avanzó en la codificación durante esta semana.</li>
+<li>Reviewed the pending requirements and planned the Sprint 3 tasks.</li>
+<li>No coding progress was made this week.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>El inicio de la implementación se retrasó.</li>
+<li>The start of the implementation was delayed.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Iniciar la implementación de los requisitos asignados en una rama independiente.</li>
-<li>Probar lo implementado antes de abrir el Pull Request.</li>
+<li>Start implementing the assigned requirements in a separate branch.</li>
+<li>Test the implementation before opening the Pull Request.</li>
 </ul>
 </td>
 </tr>
@@ -929,19 +929,19 @@
 <td><strong>Santiago Meneses</strong></td>
 <td>
 <ul>
-<li>Revisión de los requisitos pendientes y planeación de las tareas del Sprint 3.</li>
-<li>No se avanzó en la codificación durante esta semana.</li>
+<li>Reviewed the pending requirements and planned the Sprint 3 tasks.</li>
+<li>No coding progress was made this week.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>El inicio de la implementación se retrasó.</li>
+<li>The start of the implementation was delayed.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Iniciar la implementación de los requisitos asignados en una rama independiente.</li>
-<li>Apoyar la revisión de Pull Requests del equipo.</li>
+<li>Start implementing the assigned requirements in a separate branch.</li>
+<li>Help review the team's Pull Requests.</li>
 </ul>
 </td>
 </tr>
@@ -950,21 +950,21 @@
 <td><strong>Juan Fernando Duque</strong></td>
 <td>
 <ul>
-<li>Revisión del repositorio y de la wiki para identificar los requisitos del SRS aún no implementados.</li>
-<li>Planeación de las tareas de la semana siguiente.</li>
-<li>No se avanzó en la codificación durante esta semana.</li>
+<li>Reviewed the repository and the wiki to identify the SRS requirements not yet implemented.</li>
+<li>Planned the tasks for the following week.</li>
+<li>No coding progress was made this week.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>El inicio de la implementación se retrasó.</li>
+<li>The start of the implementation was delayed.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Iniciar la codificación de los requisitos asignados en una rama independiente.</li>
-<li>Escribir pruebas y abrir un Pull Request hacia main.</li>
-<li>Apoyar la integración con el resto de los módulos.</li>
+<li>Start coding the assigned requirements in a separate branch.</li>
+<li>Write tests and open a Pull Request to main.</li>
+<li>Support the integration with the rest of the modules.</li>
 </ul>
 </td>
 </tr>
@@ -972,4 +972,181 @@
 </tbody>
 </table>
 
+<h1>Weekly Report (29/09 - 04/10) — DentiFlow, Sprint 3</h1>
 
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Tasks Completed Last Week</th>
+<th>Problems or Blockers</th>
+<th>Plan for This Week</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Samuel Salazar</strong></td>
+<td>
+<ul>
+<li>Coordinated the team meeting to define how we would work during the vacation break.</li>
+<li>Shared the professor's feedback with the team and discussed how to apply it to the project.</li>
+<li>Helped organize the pending backlog tasks so each member could keep working during the break.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>The vacation break reduced the time available to work together, so we had to agree on how to keep communication and follow-up going.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Work on the assigned backlog requirements during the break.</li>
+<li>Follow up on the team's progress through the GitHub Project.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Daniel Villegas</strong></td>
+<td>
+<ul>
+<li>Participated in the meeting to define how the team would work during the vacation break.</li>
+<li>Reviewed the professor's feedback together with the team.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>The vacation break reduced the time available to work together.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Work on the assigned backlog requirements during the break.</li>
+<li>Take the professor's feedback into account in the implementation.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Santiago Meneses</strong></td>
+<td>
+<ul>
+<li>Participated in the meeting to define how the team would work during the vacation break.</li>
+<li>Reviewed the professor's feedback together with the team.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>The vacation break reduced the time available to work together.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Work on the assigned backlog requirements during the break.</li>
+<li>Take the professor's feedback into account in the implementation.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Juan Fernando Duque</strong></td>
+<td>
+<ul>
+<li>Participated in the meeting to define how the team would work during the vacation break.</li>
+<li>Reviewed the professor's feedback together with the team.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>The vacation break reduced the time available to work together.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Work on the assigned backlog requirements during the break.</li>
+<li>Take the professor's feedback into account in the implementation.</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+<h1>Weekly Report (05/10 - 13/10) — DentiFlow, Sprint 3</h1>
+
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Tasks Completed Last Week</th>
+<th>Problems or Blockers</th>
+<th>Plan for This Week</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Samuel Salazar</strong></td>
+<td>
+<ul>
+<li>Finished implementing the requirements assigned in the backlog.</li>
+<li>Followed up on the team's progress and verified that all the work proposed in the backlog was completed.</li>
+<li>Updated the status of the tasks in the GitHub Project.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>No blockers this week.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Review the final integration of the sprint functionalities.</li>
+<li>Coordinate the delivery preparation and the planning of next steps.</li>
+</ul>
+</td>
+</tr>
+
+
+<td><strong>Santiago Meneses</strong></td>
+<td>
+<ul>
+<li>Finished implementing the requirements assigned in the backlog.</li>
+<li>Helped verify that the implemented functionalities work correctly.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>No blockers this week.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Support the final integration and testing of the functionalities.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Juan Fernando Duque</strong></td>
+<td>
+<ul>
+<li>Finished implementing the requirements assigned in the backlog.</li>
+<li>Helped verify that the implemented functionalities work correctly.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>No blockers this week.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Support the final integration and testing of the functionalities.</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
