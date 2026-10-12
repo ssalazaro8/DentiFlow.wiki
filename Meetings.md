@@ -1143,7 +1143,7 @@
 </td>
 <td>
 <ul>
-<li>Support the final integration and testing of the functionalities.</li>
+<li>Due to our colleague Daniel's belated retrospective and his decision to step aside, an issue arose regarding the integration of final delivery requirements and the project's proper execution and synchronization for this sprint; nevertheless, we managed to overcome it.</li>
 </ul>
 </td>
 </tr>
