@@ -507,12 +507,17 @@ https://drive.google.com/file/d/1OJ8RxRVnxujF2Kqahw_cVDMYSScTN87d/view?usp=shari
 
 ### 1. Architecture & Data
 #### 1.1. Deployment Diagram
-<img width="1717" height="771" alt="DentiFlow-DiagramaDespliegue drawio" src="https://github.com/user-attachments/assets/3f17efaa-fc66-4495-984b-040834a777d4" />
+
+<img width="1717" height="771" alt="DentiFlow-DiagramaDespliegue drawio (2)" src="https://github.com/user-attachments/assets/48e37ecf-84fe-4e81-b8e6-912c1cb42d8a" />
+
 
 
 #### 1.2. Component Diagram
+<img width="1508" height="1178" alt="DentiFlow-DiagramaComponentes drawio" src="https://github.com/user-attachments/assets/774168cb-050a-4aec-a48f-28871dd57c63" />
+
 #### 1.3. Data Model
-<img width="1302" height="980" alt="DentiFlow-ModeloEntidadRelacion drawio" src="https://github.com/user-attachments/assets/f22b522b-fa13-4e4f-a9e4-f5abd6ffbc1f" />
+<img width="1610" height="997" alt="DentiFlow-ModeloEntidadRelacion drawio (2)" src="https://github.com/user-attachments/assets/e1f86a4f-293b-471a-8402-a84f98082aa1" />
+
 
 ### 2. Corporate Image
 
