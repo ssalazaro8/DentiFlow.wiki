@@ -506,9 +506,9 @@ https://drive.google.com/file/d/1OJ8RxRVnxujF2Kqahw_cVDMYSScTN87d/view?usp=shari
 # Deliverable 3
 
 ### 1. Architecture & Data
-#### 1.1. D
+#### 1.1. Deployment Diagram
 <img width="1717" height="771" alt="DentiFlow-DiagramaDespliegue drawio" src="https://github.com/user-attachments/assets/3f17efaa-fc66-4495-984b-040834a777d4" />
-eployment Diagram
+
 
 #### 1.2. Component Diagram
 #### 1.3. Data Model
