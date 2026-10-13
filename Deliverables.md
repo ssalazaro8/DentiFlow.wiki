@@ -529,7 +529,7 @@ https://drive.google.com/file/d/1OJ8RxRVnxujF2Kqahw_cVDMYSScTN87d/view?usp=shari
 
 <img width="1169" height="873" alt="image" src="https://github.com/user-attachments/assets/722c240b-cbb7-4f85-b162-c19525eda0e0" />
 
-### Videos 
+### 3. Videos 
 
 #### Video Equipo
 https://drive.google.com/file/d/1L-dW5X9L86yUxu8oE5AdJITU_X6t-OjI/view?usp=sharing
