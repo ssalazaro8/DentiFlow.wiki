@@ -503,3 +503,4 @@ The relational model is organized around four groups of entities:
 https://drive.google.com/file/d/1OJ8RxRVnxujF2Kqahw_cVDMYSScTN87d/view?usp=sharing
 
 
+# Deliverable 3
