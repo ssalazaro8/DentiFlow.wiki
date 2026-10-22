@@ -1152,3 +1152,82 @@
 
 </tbody>
 </table>
+<h1>Weekly Report (14/10 - 20/10) — DentiFlow, Sprint 4</h1>
+
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Tasks Completed Last Week</th>
+<th>Problems or Blockers</th>
+<th>Plan for This Week</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Santiago Meneses</strong></td>
+<td>
+<ul>
+<li>Went over the Sprint 3 presentation (13/10) with the team; the result was better than in Sprint 2.</li>
+<li>Took on the Scrum Master role for Sprint 4.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>The Sprint 4 backlog is still unorganized, so nobody has new requirements assigned yet.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Organize the Sprint 4 backlog in the GitHub Project, including what was left pending from Sprint 3.</li>
+<li>Assign the requirements among the three members and start the weekly follow-up as Scrum Master.</li>
+<li>Begin his own Sprint 4 requirements.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Samuel Salazar</strong></td>
+<td>
+<ul>
+<li>Shared with the team how the presentation of FR-11 (production timeline) and FR-27 (delivery registration) went.</li>
+<li>Supported the appointment of Santiago as Scrum Master.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Daniel's pending requirements (FR-12 Notifications and FR-14 Laboratory Analytics) still need an owner.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Review the Sprint 4 backlog proposal and say which of the pending requirements he can take.</li>
+<li>Start the implementation of what is assigned to him.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Juan Fernando Duque</strong></td>
+<td>
+<ul>
+<li>Discussed with the team the presentation of the inventory requirements, FR-13 (material tracking) and FR-28 (inventory alerts).</li>
+<li>Agreed with the change of Scrum Master for the new sprint.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>No new development during the week, because the work of Sprint 4 starts once the backlog is ready.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Give his input on the priorities of the Sprint 4 backlog.</li>
+<li>Begin development of his Sprint 4 requirements in his branch as soon as they are assigned.</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
