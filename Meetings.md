@@ -1231,3 +1231,82 @@
 
 </tbody>
 </table>
+
+<h1>Weekly Report (19/10 - 26/10) — DentiFlow, Sprint 4</h1>
+
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Tasks Completed Last Week</th>
+<th>Problems or Blockers</th>
+<th>Plan for This Week</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Santiago Meneses</strong></td>
+<td>
+<ul>
+<li>I organized the Sprint 4 backlog in the GitHub Project: seven issues written with the course template, labeled and assigned to the three of us.</li>
+<li>I added two new analytics requirements to the backlog (FR-37 Production Stage Analytics and FR-38 Material Consumption Analytics), so each of us works on a data analytics feature in the last sprint.</li>
+<li>I implemented FR-16 (User Roles) in my branch: each user is linked to their laboratory or clinic, every screen validates the role, and each role has its own start page and menu. It is pending a final review before merging it into main.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>The analytics features need several weeks of data to show meaningful results, and our current database has very few cases.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>I will open the pull request of FR-16 and merge it early, since it affects every screen.</li>
+<li>I will start FR-14 (Laboratory Analytics) and FR-34 (Delivery Calendar).</li>
+<li>I will load realistic demo data for the analytics features.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Samuel Salazar</strong></td>
+<td>
+<ul>
+<li>I received my Sprint 4 requirements: FR-37 (Production Stage Analytics) and FR-29 (Technician Workload).</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>My screens depend on the new role rules, so I am waiting for FR-16 to be merged before starting.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>I will compute the time each case spends in each production stage from the recorded stage changes (FR-37).</li>
+<li>I will show the workload of each technician in the assignment screen (FR-29).</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Juan Fernando Duque</strong></td>
+<td>
+<ul>
+<li>I received my Sprint 4 requirements: FR-38 (Material Consumption Analytics) and FR-12 (Notifications).</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>FR-12 hooks into the change of status of a case, so I have to coordinate with the team before modifying that part.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>I will calculate the weekly consumption of each material and the days left until its reorder level (FR-38).</li>
+<li>I will create the notification records and the list of pending notifications (FR-12).</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
