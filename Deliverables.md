@@ -640,10 +640,8 @@ All the functional requirements of Deliverable 1, rewritten in the requirements 
 ### 2. System design
 
 #### 2.1. Deployment View
+<img width="1718" height="837" alt="DentiFlow-DiagramaDespliegue-Sprint4 drawio" src="https://github.com/user-attachments/assets/c445e644-454f-4343-a8b4-193885a99e8a" />
 
-> ⚠️ **COMPLETAR CON EL DESPLIEGUE** — diagrama y versiones según lo que quede montado en EC2.
-
-`ARRASTRAR AQUÍ EL DIAGRAMA DE DESPLIEGUE`
 
 | Node | Technology | Version |
 |---|---|---|
@@ -652,9 +650,8 @@ All the functional requirements of Deliverable 1, rewritten in the requirements 
 | Database | SQLite, stored as a file on the instance | 3 |
 | File storage | Disk of the instance (`media/` folder) | — |
 
-#### 2.2. Implementation View
-
-`ARRASTRAR AQUÍ DentiFlow-DiagramaComponentes-Sprint4.png`
+#### 2.2. Component View
+<img width="1655" height="1171" alt="DentiFlow-DiagramaComponentes-Sprint4 drawio" src="https://github.com/user-attachments/assets/f2da8bb6-27f7-4cd2-b08e-cbb571012141" />
 
 **Architecture.** DentiFlow is a Django web application organized in eleven components, one per Django app. Each component is split in layers: `urls.py` and `views.py` receive the request and render the screen, `forms.py` validates the input, `services.py` holds the business rules, `permissions.py` decides who can do what, `selectors.py` holds the queries and `models.py` defines the data. Since Sprint 4 every request goes through two middlewares: Django's `LoginRequiredMiddleware`, which requires an active session, and DentiFlow's `RoleAccessMiddleware`, which checks the role of the user before the screen opens (FR-16).
 
@@ -674,9 +671,9 @@ In the diagram each lollipop is a view with its route in `urls.py`, named as in 
 | `reports` | Operational reports with CSV export and laboratory analytics. | FR-07, FR-14, FR-33 |
 | `notifications` | Notifications of case status changes and stock alerts, and marking them as read. | FR-12 |
 
-#### 2.3. Data Model
-
-`ARRASTRAR AQUÍ DentiFlow-ModeloDatos-Sprint4.png`
+#### 2.3.
+ Data Model
+<img width="1783" height="1715" alt="DentiFlow-ModeloDatos-Sprint4 drawio" src="https://github.com/user-attachments/assets/921f38da-cfdc-40a3-a04e-27fec2690587" />
 
 The data model is relational and is managed by Django's ORM over SQLite. Each table is drawn inside the component (Django app) it belongs to; the tables with a thick border were created or modified in Sprint 4.
 
@@ -829,25 +826,5 @@ The weekly meetings are recorded in the [Meetings](https://github.com/ssalazaro8
 | 14/10 - 20/10 · 19/10 - 26/10 · 26/10 - 02/11 | Sprint 4 |
 
 The feedback of the professor in each Sprint Review was taken as the input for the following sprint. For example, the review of Deliverable 3 asked to avoid crossings in the component diagram and to show the component of each table in the data model; both changes are in sections 2.2 and 2.3.
-
-#### 7.3. Retrospective
-
-> ⚠️ **CONFIRMAR CON EL EQUIPO DESPUÉS DE LA SPRINT REVIEW** — borrador basado en lo que pasó en el Sprint 4.
-
-**Sprint 4**
-
-- **What should we continue to do? (best practices)**
-  - Writing each requirement as an issue with its tasks before starting, so everybody knew what "done" meant.
-  - Working on personal branches and integrating through pull requests, reviewing the conflicts before merging.
-  - Writing automated tests for each requirement: the project reached 192 tests, which let us integrate the work of three people without breaking what already worked.
-  - Loading realistic demo data (`seed_demo`), which made the analytics features meaningful in the demo.
-- **What should we start doing? (process improvements)**
-  - Merging the changes that affect the whole application (such as the user roles) at the beginning of the sprint, so the other features are built on top of them.
-  - Integrating more often during the sprint instead of near the end, to keep the conflicts small.
-  - Closing the issue of a requirement in the same pull request that completes it (`Closes #n`).
-  - Running usability tests earlier, while there is still time to implement every improvement found.
-- **What should we stop doing? (process problems and bottlenecks)**
-  - Leaving the deployment for the end of the project.
-  - Merging pull requests before checking them against the latest version of `main`.
 
 ---
