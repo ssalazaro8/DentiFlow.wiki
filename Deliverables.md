@@ -645,10 +645,16 @@ All the functional requirements of Deliverable 1, rewritten in the requirements 
 
 | Node | Technology | Version |
 |---|---|---|
-| Client | Web browser (Chrome, Edge, Firefox, Safari), Bootstrap 5.3.3, Font Awesome 6.5.2, Chart.js 4.4.7 | Current versions |
-| Application server | AWS EC2 instance, `SISTEMA OPERATIVO` with Python `VERSIÓN` and Django 5.2.16 | `COMPLETAR` |
-| Database | SQLite, stored as a file on the instance | 3 |
+| Client | Web browser (Chrome, Edge, Firefox, Safari) on a computer, tablet or smartphone | Current versions |
+| Interface libraries (CDN) | Bootstrap · Font Awesome · Chart.js | 5.3.3 · 6.5.2 · 4.4.7 |
+| Application server | Amazon EC2 `t2.micro` (1 vCPU, 1 GiB RAM), region us-east-1 | — |
+| Operating system | Amazon Linux | 2023 |
+| Runtime | Python (virtual environment) | 3.11.18 |
+| Web framework and server | Django with its development server (`runserver`, port 80) | 5.2.16 |
+| Libraries | asgiref · sqlparse · tzdata | 3.12.1 · 0.5.5 · 2026.3 |
+| Database | SQLite (`db.sqlite3` on the instance) | 3 |
 | File storage | Disk of the instance (`media/` folder) | — |
+| Source code | GitHub repository `ssalazaro8/DentiFlow`, branch `main` | — |
 
 #### 2.2. Component View
 <img width="1655" height="1171" alt="DentiFlow-DiagramaComponentes-Sprint4 drawio" src="https://github.com/user-attachments/assets/f2da8bb6-27f7-4cd2-b08e-cbb571012141" />
@@ -752,8 +758,8 @@ python manage.py runserver         # http://127.0.0.1:8000 (add a port to change
 ---
 
 ### 5. Executive Project Infographic
+<img width="2400" height="4255" alt="image-1793683501121" src="https://github.com/user-attachments/assets/bed02307-f121-4c6b-83eb-8165780b5169" />
 
-`ARRASTRAR AQUÍ LA INFOGRAFÍA`
 
 ---
 
