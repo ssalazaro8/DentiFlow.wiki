@@ -660,17 +660,20 @@ _Modelo de datos del software (se sugiere un modelo relacional estandarizado)._
 
 ### 3. Usability Analysis
 
-_Describir las actividades de validación de usabilidad realizadas con usuarios potenciales (participantes, método, tareas)._
+Se realizaron dos actividades de validación de usabilidad:
 
-_TODO: descripción de las actividades._
+- **Revisión heurística con un experto UX/UI de Sapiencia:** evaluó la navegación, la jerarquía visual y el contraste de la interfaz de casos, asignación de técnicos y analítica de etapas.
+- **Prueba de recorrido con una endodoncista** (familiar de un compañero del equipo), como usuaria potencial de clínica: revisó el estado de sus casos y la información de entrega, sin guía previa.
 
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
-| _TODO_ | _TODO_ | _TODO_ |
-| _TODO_ | _TODO_ | _TODO_ |
-| _TODO_ | _TODO_ | _TODO_ |
-
----
+| The production timeline failed with a server error when a stage change had no responsible user recorded. | High | Implemented: the timeline shows "System" when no responsible user is recorded. |
+| Technician assignment gave no information about each technician's current load, so the laboratory could not balance work. | High | Implemented: the assignment screen shows a workload table (active cases and cases completed in the last 30 days), highlighting technicians with no active cases and the one with the highest load. |
+| Users could not see which cases each technician was handling or how far along they were. | Medium | Implemented: a per-laboratory "Technicians" page lists each technician's cases with stage and a progress bar. |
+| The laboratory could not identify production bottlenecks. | Medium | Implemented: a stage analytics screen shows the average time per stage, with filters by service type and date range, and highlights the slowest stage. |
+| The "Delivery Information" block had low-contrast labels on a solid green background, making it hard to read. | Medium | Implemented: the block uses a light green background with readable labels. |
+| The case list shows "No dental cases registered" to users who are not authorized for any laboratory, which looks like an empty system. | High | Planned: show a message explaining that access depends on laboratory authorization. |
+| The "Assign technician" button only appears when a case is accepted, and users did not know why it was missing on other cases. | Medium | Planned: show a short hint explaining when assignment becomes available. |
 
 ### 4. Repository
 
