@@ -625,11 +625,13 @@ All the functional requirements of Deliverable 1, rewritten in the requirements 
 **Summary:** all 12 Must Have and all 13 Should Have requirements were developed, plus the two new Should Have requirements (FR-37 and FR-38) and two Could Have requirements (FR-33 and FR-34). Daniel Villegas left the course during Sprint 3; his pending requirements (FR-12 and FR-14) were reassigned to Juan Fernando Duque and Santiago Meneses.
 
 #### 1.4. Deployment Validation
+DentiFlow is deployed on an **Amazon EC2** instance of the AWS Academy Learner Lab (region us-east-1), following the steps of Workshop 4: the repository is cloned from GitHub, the dependencies are installed in a Python virtual environment and the Django server listens on port 80.
 
+- **Deployment URL:** http://54.175.181.235
+- **Deployment URL:** http://`[IP_O_DOMINIO](http://54.175.181.235)`
+- **Screenshot of the deployed application:**
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/12188fa0-a194-498c-b952-ab0d2858cf74" />
 
-- **Deployment URL:** http://`[IP_O_DOMINIO](http://54.175.181.235)`
-- **Screenshot of the deployed application:** `ARRASTRAR AQUÍ LA CAPTURA DE LA APP DESPLEGADA`
 - **Deployment limitations:**
   - The application runs on an AWS Academy Learner Lab instance. The lab session stops the instance when it ends, so the application is only available while a session is active.
   - The application is served over HTTP, without a domain or an SSL certificate.
@@ -656,7 +658,7 @@ All the functional requirements of Deliverable 1, rewritten in the requirements 
 | File storage | Disk of the instance (`media/` folder) | — |
 | Source code | GitHub repository `ssalazaro8/DentiFlow`, branch `main` | — |
 
-#### 2.2. Component View
+#### 2.2. Implementation View
 <img width="1655" height="1171" alt="DentiFlow-DiagramaComponentes-Sprint4 drawio" src="https://github.com/user-attachments/assets/f2da8bb6-27f7-4cd2-b08e-cbb571012141" />
 
 **Architecture.** DentiFlow is a Django web application organized in eleven components, one per Django app. Each component is split in layers: `urls.py` and `views.py` receive the request and render the screen, `forms.py` validates the input, `services.py` holds the business rules, `permissions.py` decides who can do what, `selectors.py` holds the queries and `models.py` defines the data. Since Sprint 4 every request goes through two middlewares: Django's `LoginRequiredMiddleware`, which requires an active session, and DentiFlow's `RoleAccessMiddleware`, which checks the role of the user before the screen opens (FR-16).
@@ -677,8 +679,7 @@ In the diagram each lollipop is a view with its route in `urls.py`, named as in 
 | `reports` | Operational reports with CSV export and laboratory analytics. | FR-07, FR-14, FR-33 |
 | `notifications` | Notifications of case status changes and stock alerts, and marking them as read. | FR-12 |
 
-#### 2.3.
- Data Model
+#### 2.3. Data Model
 <img width="1783" height="1715" alt="DentiFlow-ModeloDatos-Sprint4 drawio" src="https://github.com/user-attachments/assets/921f38da-cfdc-40a3-a04e-27fec2690587" />
 
 The data model is relational and is managed by Django's ORM over SQLite. Each table is drawn inside the component (Django app) it belongs to; the tables with a thick border were created or modified in Sprint 4.
