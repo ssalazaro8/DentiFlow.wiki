@@ -1310,3 +1310,84 @@
 
 </tbody>
 </table>
+
+<h1>Weekly Report (26/10 - 02/11) — DentiFlow, Sprint 4</h1>
+
+<table>
+<thead>
+<tr>
+<th>Team Member</th>
+<th>Tasks Completed Last Week</th>
+<th>Problems or Blockers</th>
+<th>Plan for This Week</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Santiago Meneses</strong></td>
+<td>
+<ul>
+<li>I finished FR-16 (User Roles): the menu, the buttons and every screen now depend on the role of the user, and a clinic account only sees the cases of its own clinic.</li>
+<li>I implemented FR-14 (Laboratory Analytics): case volume, average production time and on time delivery percentage, grouped by week or by month, with charts and only with the data of the user's laboratory.</li>
+<li>I implemented FR-34 (Delivery Calendar): a monthly calendar with each case on its due date, where overdue cases are highlighted in red and delivered cases are crossed out.</li>
+<li>I created the <code>seed_demo</code> command, which loads twelve weeks of demo cases, deliveries, workflow changes and material consumption, so the analytics show real trends.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>The three branches changed the same files (menu, permissions, case services and tests), so each integration had conflicts that I had to resolve keeping the work of everyone.</li>
+<li>Some screens of the sprint reached main before FR-16, so they were open to any user until I added them to the role table.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>I will present my requeriments in Sprint 4 review.</li>
+<li>I will deploy DentiFlow on AWS EC2.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Samuel Salazar</strong></td>
+<td>
+<ul>
+<li>I implemented FR-37 (Production Stage Analytics): the average time a case spends in each production stage, with filters by service and dates, highlighting the slowest stage.</li>
+<li>I implemented FR-29 (Technician Workload): the active and recently completed cases of each technician, shown in the technician assignment and in a screen per laboratory.</li>
+<li>I fixed the case timeline when a stage change has no responsible user, and adjusted the colors of the delivery block.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>I merged my work before FR-16 reached main, so my two screens did not check the role yet; Santiago added that check during the integration.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>I will present FR-37 and FR-29 in the Sprint 4 review.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td><strong>Juan Fernando Duque</strong></td>
+<td>
+<ul>
+<li>I implemented FR-12 (Notifications): users are notified when the status of a case changes and when a material reaches its reorder level, with a bell in the menu and a list of notifications.</li>
+<li>I implemented FR-38 (Material Consumption Analytics): weekly consumption of each material, average consumption per service type and the estimated days until each material reaches its reorder level.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>No problems reported.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>I will present FR-12 and FR-38 in the Sprint 4 review.</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
