@@ -553,114 +553,148 @@ https://drive.google.com/file/d/1tlJmx8XvQv2e7exSxl3vzHpKSl-Rev4u/view?usp=shari
 
 #### 1.1. Product Vision Board Validation
 
-How the final product fulfills each element of the Product Vision Board defined at the beginning of the project.
+The table compares the final product with each element of the [Product Vision Board](https://github.com/ssalazaro8/DentiFlow/wiki/Activities) defined at the beginning of the project.
 
 | Element | Initial Definition | Achievement Level | Evidence |
 |---|---|---|---|
-| Vision | _TODO_ | _TODO_ | _TODO_ |
-| Target group | _TODO_ | _TODO_ | _TODO_ |
-| Needs | _TODO_ | _TODO_ | _TODO_ |
-| Product | _TODO_ | _TODO_ | _TODO_ |
-| Business Goals | _TODO_ | _TODO_ | _TODO_ |
+| **Vision** | A web platform for dental laboratories, clinics and dentists that centralizes order management, real-time tracking, communication, inventory and billing, replacing WhatsApp, spreadsheets and paper. | **High.** Orders, tracking, inventory and in-app communication are centralized in one web application. Billing was left out of scope (FR-18, Won't Have). | A case is created by the clinic, accepted by the laboratory, assigned to a technician, moved through the production stages and delivered, all inside DentiFlow. Every change is recorded with its responsible user and date (FR-01, FR-09, FR-10, FR-22, FR-27). |
+| **Target group** | Primary users: dental laboratories, dental technicians and lab managers. Secondary users: dental clinics, dentists and dental assistants. | **High.** Each group has its own role, home page and menu. | FR-16 defines four roles: laboratory **administrator** (lab manager), **receptionist**, **technician** and **clinic**. Dentists and assistants use the clinic account or a personal account that only creates and follows its own cases. |
+| **Needs** | Manual workflows (WhatsApp, calls, spreadsheets, paper) cause poor communication, delays, high costs and lack of traceability. The benefit expected was a centralized workflow with real-time tracking and better communication. | **High.** The questions that used to be answered by phone ("where is my case?", "when will it arrive?") are answered by the system. | Case tracking and production timeline (FR-10, FR-11), notifications on every status change (FR-12), delivery calendar with overdue cases highlighted (FR-34) and the clinic view, where each clinic sees only its own cases (FR-16). |
+| **Product** | 20 features: Authentication, User Roles, Order Management, Patient Records, File Upload, Case Tracking, Real-time Timeline, Technician Assignment, Workflow Management, Chat, Notifications, Inventory, Material Tracking, Customer Management, Billing, Reports, Dashboard, Analytics, Multi-tenant Support and AI Quality Assistant. | **15 of the 17 features in scope were delivered.** The three Won't Have features (Billing, Multi-tenant Support, AI Quality Assistant) were out of scope from the start. | Not delivered: **Chat** (Could Have) and a dedicated **Patient Records** module; the patient information is written in the description of the case. The full list of requirements and their status is in section 1.3. |
+| **Business Goals** | Reduce turnaround times, improve operational efficiency, lower operational costs, digitize dental workflows, increase customer satisfaction and launch a scalable SaaS platform. | **Partial.** The workflow is fully digitized and the laboratory can now measure its turnaround, but the impact on costs and satisfaction can only be confirmed with real laboratories over time. | The analytics features measure the goals directly: average production time and on-time deliveries (FR-14), slowest production stage (FR-37), technician workload (FR-29) and material consumption (FR-38). The application is deployed on AWS (section 1.4); a multi-tenant SaaS remains future work (section 6). |
 
 #### 1.2. Data Analytics Requirement Validation
 
-How the project incorporates data analytics capabilities.
+DentiFlow turns the data that the laboratory already records while it works (cases, stage changes, deliveries and material consumption) into indicators for decision making. Every analytics screen only uses the data of the user's own laboratory.
 
 | Analytics Feature | Data Used | Insight Generated | Decision Supported |
 |---|---|---|---|
-| Production Dashboard (FR-06) | _TODO_ | _TODO_ | _TODO_ |
-| Operational Reports (FR-07) | _TODO_ | _TODO_ | _TODO_ |
-| Laboratory Analytics (FR-14) | _TODO_ | _TODO_ | _TODO_ |
-| Technician Workload (FR-29) | _TODO_ | _TODO_ | _TODO_ |
-| _TODO_ | _TODO_ | _TODO_ | _TODO_ |
+| **Production Dashboard (FR-06)** | Status of the cases of the laboratory. | How many cases are pending, in progress and completed, and how they are distributed by status. | Where to focus the work of the day, for example accepting the pending cases before they accumulate. |
+| **Operational Reports (FR-07, FR-33)** | Cases filtered by date range and status, with their stage and due date. | Totals by status, overdue cases, average turnaround of the finished cases and distribution by production stage. Exportable to CSV. | Reviewing the performance of a period, following up the overdue cases and sharing the figures outside the system. |
+| **Laboratory Analytics (FR-14)** | Reception date, acceptance date and delivery date of each case, and its due date. | Evolution of the case volume, the average production time and the percentage of on-time deliveries, by week or by month (last 12 periods). | Planning capacity and staff when the volume grows, and detecting when production starts to slow down or miss due dates. |
+| **Production Stage Analytics (FR-37)** | Recorded stage changes of every case (stage, date), filtered by service type and date range. | Average time that the cases spend in each production stage, highlighting the slowest one. | Which stage to improve first (the bottleneck) and for which type of service. |
+| **Technician Workload (FR-29)** | Technician assignments and the status of the assigned cases. | Active cases of each technician, cases completed in the last 30 days, technicians without work and the one with the highest workload. | Which technician should receive the next case, balancing the work of the team. |
+| **Material Consumption Analytics (FR-38)** | Material consumption per case, current stock and reorder level of each material. | Weekly consumption of each material, average consumption per type of service and estimated days until each material reaches its reorder level. | When to buy each material and how much, before production stops for lack of stock. |
+| **Delivery Calendar (FR-34)** | Due date and status of the cases the user can see. | Deliveries planned per day, highlighting the overdue and the delivered cases. | Planning the deliveries of the coming days and attending the overdue cases first. |
 
 #### 1.3. Project Requirements
 
-All functional requirements from Deliverable 1, with their development status. Requirements added during development go at the end of the table.
+All the functional requirements of Deliverable 1, rewritten in the requirements format used in the backlog, with their development status. The two requirements added during Sprint 4 (FR-37 and FR-38) are at the end of the table.
 
 | Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
 |---|---|---|---|---|
-| FR-01 | Dental Case Management | | | |
-| FR-02 | Digital Case Files Management | | | |
-| FR-03 | Production Workflow Management | | | |
-| FR-04 | Dental Clinic Management | | | |
-| FR-05 | Material Inventory Management | | | |
-| FR-08 | Laboratory Search | | | |
-| FR-15 | Authentication | | | |
-| FR-16 | User Roles | | | |
-| FR-21 | Laboratory User Management | | | |
-| FR-22 | Case Status History | | | |
-| FR-23 | Workflow Stage Configuration | | | |
-| FR-24 | Case File Download | | | |
-| FR-06 | Production Dashboard | | | |
-| FR-07 | Operational Reports | | | |
-| FR-09 | Technician Assignment | | | |
-| FR-10 | Case Tracking | | | |
-| FR-11 | Production Timeline | | | |
-| FR-12 | Notifications | | | |
-| FR-13 | Material Tracking | | | |
-| FR-14 | Laboratory Analytics | | | |
-| FR-25 | Case Search | | | |
-| FR-26 | Case Filtering | | | |
-| FR-27 | Delivery Registration | | | |
-| FR-28 | Inventory Alerts | | | |
-| FR-29 | Technician Workload | | | |
-| FR-17 | Internal Chat | | | |
-| FR-30 | Case Comments | | | |
-| FR-31 | File Preview | | | |
-| FR-32 | Favorite Cases | | | |
-| FR-33 | Report Export | | | |
-| FR-34 | Delivery Calendar | | | |
-| FR-35 | Email Notifications | | | |
-| FR-36 | Case Archive | | | |
-| FR-18 | Billing (Won't Have, out of scope) | No | — | — |
-| FR-19 | Multi-tenant Support (Won't Have, out of scope) | No | — | — |
-| FR-20 | AI Quality Assistant (Won't Have, out of scope) | No | — | — |
-| _TODO_ | _New requirement added during development_ | | | |
+| FR-01 | **Dental Case Management (Must).** WHEN a dental clinic submits a new treatment request THE DentiFlow system SHALL register the dental case with its clinic, laboratory, service type, description and due date, and keep it updated throughout its lifecycle. | Yes | 1 | Samuel Salazar |
+| FR-02 | **Digital Case Files Management (Must).** WHEN a user attaches a file to a dental case THE DentiFlow system SHALL store the file (STL, X-ray, photograph, prescription or supporting document) linked to that case. | Yes | 1 | Samuel Salazar |
+| FR-03 | **Production Workflow Management (Must).** WHILE a dental case is in production THE DentiFlow system SHALL record its current workflow stage and its progress percentage. | Yes | 1 | Daniel Villegas |
+| FR-04 | **Dental Clinic Management (Must).** WHEN a new dental clinic joins the platform THE DentiFlow system SHALL register the clinic with its NIT and contact information and associate its dental cases. | Yes | 1 | Santiago Meneses |
+| FR-05 | **Material Inventory Management (Must).** WHEN an inventory transaction occurs THE DentiFlow system SHALL update the stock of the affected material so it reflects the available quantity. | Yes | 1 | Daniel Villegas |
+| FR-08 | **Laboratory Search (Must).** WHEN a clinic or dentist searches for a laboratory THE DentiFlow system SHALL return only the laboratories that match the selected city, service and minimum rating. | Yes | 1 | Juan Fernando Duque |
+| FR-15 | **Authentication (Must).** IF a user requests a protected screen without an active session THEN THE DentiFlow system SHALL redirect the user to the login page before granting access. | Yes | 1 | Juan Fernando Duque |
+| FR-16 | **User Roles (Must).** WHILE a user performs an operation THE DentiFlow system SHALL enforce the permissions of that user's role (laboratory administrator, receptionist, technician or clinic), rejecting every operation the role does not allow and showing each role only the screens it uses. | Yes | 1 (partial), 4 | Santiago Meneses |
+| FR-21 | **Laboratory User Management (Must).** WHEN a laboratory administrator registers a member of the staff THE DentiFlow system SHALL store their personal information, role and account status. | Yes | 2 | Daniel Villegas |
+| FR-22 | **Case Status History (Must).** WHEN a dental case changes its production stage THE DentiFlow system SHALL record the previous stage, the new stage, the responsible user and the date of the change. | Yes | 2 | Daniel Villegas |
+| FR-23 | **Workflow Stage Configuration (Must).** WHEN a laboratory manager configures the production workflow THE DentiFlow system SHALL store the sequence of stages of that laboratory, independent from the stages of the other laboratories. | Yes | 2 | Juan Fernando Duque |
+| FR-24 | **Case File Download (Must).** IF a user requests a file attached to a dental case THEN THE DentiFlow system SHALL allow the download only to the users associated with that case. | Yes | 2 | Juan Fernando Duque |
+| FR-06 | **Production Dashboard (Should).** WHEN a laboratory administrator opens the dashboard THE DentiFlow system SHOULD display the pending, in progress and completed cases of the laboratory and their distribution by status. | Yes | 2 | Santiago Meneses |
+| FR-07 | **Operational Reports (Should).** WHEN a user requests operational data THE DentiFlow system SHOULD generate the production report and the case status report, filtered by date range and status. | Yes | 2 | Santiago Meneses |
+| FR-09 | **Technician Assignment (Should).** WHEN a laboratory accepts a dental case THE DentiFlow system SHOULD allow assigning a technician to it and display that technician in the case detail. | Yes | 2 | Samuel Salazar |
+| FR-10 | **Case Tracking (Should).** WHILE a dental case is in production THE DentiFlow system SHOULD display its current stage and progress to the users involved in the case. | Yes | 2 | Samuel Salazar |
+| FR-11 | **Production Timeline (Should).** WHEN a user reviews a dental case THE DentiFlow system SHOULD display the production timeline ordered by date, with the responsible user and the time elapsed between events. | Yes | 3 | Samuel Salazar |
+| FR-12 | **Notifications (Should).** AS SOON AS a dental case changes its status or a material reaches its reorder level THE DentiFlow system SHOULD notify each user involved, identifying the affected case or material and its new state. | Yes | 4 | Juan Fernando Duque |
+| FR-13 | **Material Tracking (Should).** WHEN production consumes materials THE DentiFlow system SHOULD record each consumption linked to its dental case and discount it from the stock. | Yes | 3 | Juan Fernando Duque |
+| FR-14 | **Laboratory Analytics (Should).** IF a laboratory manager requests analytical metrics THEN THE DentiFlow system SHOULD display the evolution of the case volume, the average production time and the on-time delivery percentage, grouped by week or by month and restricted to the data of that laboratory. | Yes | 4 | Santiago Meneses |
+| FR-25 | **Case Search (Should).** IF a user needs to locate a specific dental case THEN THE DentiFlow system SHOULD search the cases by case number, clinic and requester, returning only the cases that user is authorized to see. | Yes | 3 | Santiago Meneses |
+| FR-26 | **Case Filtering (Should).** IF a user filters the dental case list THEN THE DentiFlow system SHOULD display only the cases that satisfy the selected status, service type and due date range. | Yes | 3 | Santiago Meneses |
+| FR-27 | **Delivery Registration (Should).** WHEN a completed dental case is delivered THE DentiFlow system SHOULD record the delivery date, the destination clinic and the user who registered it. | Yes | 3 | Samuel Salazar |
+| FR-28 | **Inventory Alerts (Should).** IF a material reaches its reorder level THEN THE DentiFlow system SHOULD open a stock alert that identifies the affected material. | Yes | 3 | Juan Fernando Duque |
+| FR-29 | **Technician Workload (Should).** WHILE a laboratory manager assigns a technician to a dental case THE DentiFlow system SHOULD display the workload of each technician of the laboratory, showing their active cases and the cases they completed in the last 30 days. | Yes | 4 | Samuel Salazar |
+| FR-17 | **Internal Chat (Could).** WHEN users of a clinic and a laboratory need to communicate THE DentiFlow system COULD transmit internal messages associated with the corresponding dental case. | No | — | — |
+| FR-30 | **Case Comments (Could).** WHEN a user adds information to a dental case THE DentiFlow system COULD record the comment with its author and creation date. | No | — | — |
+| FR-31 | **File Preview (Could).** WHEN a user selects a digital case file THE DentiFlow system COULD display a preview of the file without downloading it. | No | — | — |
+| FR-32 | **Favorite Cases (Could).** WHEN a user marks a dental case as a favorite THE DentiFlow system COULD keep it in a list associated with that user. | No | — | — |
+| FR-33 | **Report Export (Could).** WHEN a user requests an operational report THE DentiFlow system COULD export it to a file that preserves the displayed information. | Yes (CSV, built together with FR-07) | 2 | Santiago Meneses |
+| FR-34 | **Delivery Calendar (Could).** IF a user wants to plan the upcoming deliveries THEN THE DentiFlow system COULD display a monthly calendar of the dental cases placed on their due date, highlighting the overdue cases and restricted to the cases that user is authorized to see. | Yes | 4 | Santiago Meneses |
+| FR-35 | **Email Notifications (Could).** WHEN a dental case reaches a completed status THE DentiFlow system COULD send an email that identifies the corresponding case. | No | — | — |
+| FR-36 | **Case Archive (Could).** WHEN a dental case is completed THE DentiFlow system COULD archive it, keeping it available for consultation. | No | — | — |
+| FR-18 | **Billing (Won't).** THE DentiFlow system WON'T include billing and invoicing features in this release. | No (out of scope) | — | — |
+| FR-19 | **Multi-tenant Support (Won't).** THE DentiFlow system WON'T support several independent organizations within the same deployment in this release. | No (out of scope) | — | — |
+| FR-20 | **AI Quality Assistant (Won't).** THE DentiFlow system WON'T include AI-based quality inspection in this release. | No (out of scope) | — | — |
+| FR-37 | **Production Stage Analytics (Should) — new.** IF a laboratory manager wants to identify production bottlenecks THEN THE DentiFlow system SHOULD display the average time that the cases spend in each production stage, computed from the recorded stage changes and filtered by service type and date range. | Yes | 4 | Samuel Salazar |
+| FR-38 | **Material Consumption Analytics (Should) — new.** IF a laboratory manager reviews the use of materials THEN THE DentiFlow system SHOULD display the weekly consumption of each material, the average consumption per type of service and the estimated days until each material reaches its reorder level. | Yes | 4 | Juan Fernando Duque |
+
+**Summary:** all 12 Must Have and all 13 Should Have requirements were developed, plus the two new Should Have requirements (FR-37 and FR-38) and two Could Have requirements (FR-33 and FR-34). Daniel Villegas left the course during Sprint 3; his pending requirements (FR-12 and FR-14) were reassigned to Juan Fernando Duque and Santiago Meneses.
 
 #### 1.4. Deployment Validation
 
-- **Deployment URL:** _TODO_
-- **Screenshot of the deployed application:** _TODO (insertar imagen)_
-- **Deployment limitations:** _TODO_
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/12188fa0-a194-498c-b952-ab0d2858cf74" />
 
-<!-- Si la aplicación no es pública, explicar el motivo y adjuntar evidencia alternativa del despliegue exitoso. -->
+- **Deployment URL:** http://`[IP_O_DOMINIO](http://54.175.181.235)`
+- **Screenshot of the deployed application:** `ARRASTRAR AQUÍ LA CAPTURA DE LA APP DESPLEGADA`
+- **Deployment limitations:**
+  - The application runs on an AWS Academy Learner Lab instance. The lab session stops the instance when it ends, so the application is only available while a session is active.
+  - The application is served over HTTP, without a domain or an SSL certificate.
+  - The database (SQLite) and the uploaded files are stored on the disk of the instance, without automatic backups.
 
 ---
 
-### 2. System Design
+### 2. System design
 
 #### 2.1. Deployment View
 
-_Deployment Diagram (UML) que muestra cómo se integran los elementos del sistema: producto físico, software, hardware y redes. Incluir nombres y versiones de las tecnologías._
+> ⚠️ **COMPLETAR CON EL DESPLIEGUE** — diagrama y versiones según lo que quede montado en EC2.
 
-<img src="_TODO_" alt="Deployment Diagram" width="800">
+`ARRASTRAR AQUÍ EL DIAGRAMA DE DESPLIEGUE`
 
 | Node | Technology | Version |
 |---|---|---|
-| Client | Web browser | _TODO_ |
-| Application server | _TODO_ | _TODO_ |
-| Database | _TODO_ | _TODO_ |
-| File storage | _TODO_ | _TODO_ |
+| Client | Web browser (Chrome, Edge, Firefox, Safari), Bootstrap 5.3.3, Font Awesome 6.5.2, Chart.js 4.4.7 | Current versions |
+| Application server | AWS EC2 instance, `SISTEMA OPERATIVO` with Python `VERSIÓN` and Django 5.2.16 | `COMPLETAR` |
+| Database | SQLite, stored as a file on the instance | 3 |
+| File storage | Disk of the instance (`media/` folder) | — |
 
 #### 2.2. Implementation View
 
-_Component Diagram (UML) con los módulos de software y sus relaciones de dependencia. Debe representar todos los requisitos funcionales desarrollados._
+`ARRASTRAR AQUÍ DentiFlow-DiagramaComponentes-Sprint4.png`
 
-<img src="_TODO_" alt="Component Diagram" width="800">
+**Architecture.** DentiFlow is a Django web application organized in eleven components, one per Django app. Each component is split in layers: `urls.py` and `views.py` receive the request and render the screen, `forms.py` validates the input, `services.py` holds the business rules, `permissions.py` decides who can do what, `selectors.py` holds the queries and `models.py` defines the data. Since Sprint 4 every request goes through two middlewares: Django's `LoginRequiredMiddleware`, which requires an active session, and DentiFlow's `RoleAccessMiddleware`, which checks the role of the user before the screen opens (FR-16).
+
+In the diagram each lollipop is a view with its route in `urls.py`, named as in the code, and each dashed arrow goes from the functionality that needs something to the functionality it requires. The orange elements are new in Sprint 4.
+
+| Component | Responsibility | Requirements |
+|---|---|---|
+| `accounts` | Login and logout, the table of permissions of each role, the role middleware and the menu of each role. | FR-15, FR-16 |
+| `common` | Home page: sends each user to the start screen of their role. | FR-16 |
+| `clinics` | Registration of dental clinics, their user accounts and the clinic view of its cases. | FR-04 |
+| `laboratories` | Laboratories, laboratory search, authorized users and technicians. | FR-08 |
+| `users` | Registration of the laboratory staff with their role and account status. | FR-21 |
+| `dental_cases` | Dental cases: registration, acceptance or rejection, technician assignment, search and filters, completion and delivery, dashboard, technician workload and delivery calendar. | FR-01, FR-06, FR-09, FR-25, FR-26, FR-27, FR-29, FR-34 |
+| `documents` | Files attached to a case: upload, list, download and deletion. | FR-02, FR-24 |
+| `workflow` | Production stages of each laboratory, stage changes with their history, case tracking, timeline and stage analytics. | FR-03, FR-10, FR-11, FR-22, FR-23, FR-37 |
+| `inventory` | Materials, stock, consumption per case, stock alerts and consumption analytics. | FR-05, FR-13, FR-28, FR-38 |
+| `reports` | Operational reports with CSV export and laboratory analytics. | FR-07, FR-14, FR-33 |
+| `notifications` | Notifications of case status changes and stock alerts, and marking them as read. | FR-12 |
 
 #### 2.3. Data Model
 
-_Modelo de datos del software (se sugiere un modelo relacional estandarizado)._
+`ARRASTRAR AQUÍ DentiFlow-ModeloDatos-Sprint4.png`
 
-<img src="_TODO_" alt="Data Model" width="800">
+The data model is relational and is managed by Django's ORM over SQLite. Each table is drawn inside the component (Django app) it belongs to; the tables with a thick border were created or modified in Sprint 4.
+
+| Component | Tables |
+|---|---|
+| `accounts` | `User` (Django's `django.contrib.auth` user table, used by the `accounts` component for login and roles) |
+| `users` | `LaboratoryUser` (now linked to its `User` account and its `Laboratory`, FR-16) |
+| `clinics` | `Clinic`, `clinic_users` (new: accounts that belong to each clinic, FR-16) |
+| `laboratories` | `Laboratory`, `laboratory_authorized_users`, `laboratory_technicians` |
+| `dental_cases` | `DentalCase`, `TechnicianAssignment`, `DeliveryRegistration`, `DentalCaseFile` |
+| `documents` | `CaseFile` |
+| `workflow` | `Workflow`, `WorkflowUpdate`, `WorkflowStage` |
+| `inventory` | `Material`, `MaterialConsumption`, `StockAlert` |
+| `notifications` | `Notification` (new, FR-12) |
 
 ---
 
-### 3. Usability Analysis
-
-### 3. Usability Analysis
+### 3. Usability analysis
 
 Two usability validation activities were conducted with potential users:
 
@@ -677,35 +711,52 @@ Two usability validation activities were conducted with potential users:
 | The case list shows "No dental cases registered" to users not authorized for any laboratory, which looks like an empty system. | High | Planned: show a message explaining that access depends on laboratory authorization. |
 | The "Assign technician" button only appears when a case is accepted, and users did not know why it was missing on other cases. | Medium | Planned: show a short hint explaining when assignment becomes available. |
 
+---
+
 ### 4. Repository
 
-Repositorio en GitHub: _TODO (enlace)_
+**Repository:** https://github.com/ssalazaro8/DentiFlow
 
-- Cada integrante debe tener commits en el repositorio.
-- Cada commit con comentario descriptivo que indique el requisito que se desarrolla.
+Every member works on a personal branch (`santiago`, `salazar`, `Duque`) and integrates into `main` through pull requests. Commit messages follow the format `type: description (requirement)`, for example `feat: delivery calendar (FR-34)` or `fix: apply roles to stage analytics and technician workload (FR-16)`, so each commit states the requirement it develops.
 
-**README – requisitos previos e instalación**
+The [README](https://github.com/ssalazaro8/DentiFlow#readme) explains:
 
-- Librerías que deben instalarse antes de ejecutar el programa: _TODO_
-- Comandos de instalación (con sus parámetros): _TODO_
+**Libraries to install before running the program** (listed in `requirements.txt`):
 
-**README – ejecución**
+| Library | Version |
+|---|---|
+| Python | 3.11 or later |
+| Django | 5.2.16 |
+| asgiref | 3.12.1 |
+| sqlparse | 0.5.5 |
+| tzdata | 2026.3 |
 
-- Comandos para ejecutar el programa (con sus parámetros): _TODO_
+**Commands to install the libraries:**
+
+```bash
+git clone https://github.com/ssalazaro8/DentiFlow.git
+cd DentiFlow
+python -m venv .venv
+source .venv/bin/activate          # On Windows: .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+**Commands to run the program:**
+
+```bash
+python manage.py migrate           # creates or updates the database
+python manage.py createsuperuser   # creates the first administrator
+python manage.py seed_demo         # optional: loads 12 weeks of demo data
+python manage.py runserver         # http://127.0.0.1:8000 (add a port to change it, e.g. runserver 8080)
+```
+
+`seed_demo` accepts `--laboratory "<name>"` to choose the laboratory, `--password <password>` to also create demo accounts for each role, and `--reset` to load the demo data again.
 
 ---
 
 ### 5. Executive Project Infographic
 
-<img src="_TODO_" alt="Executive Project Infographic" width="800">
-
-- **Project Overview:** Nombre del proyecto _TODO_ · Integrantes _TODO_ · Product Owner / Cliente _TODO_
-- **Problem Statement (máx. 50 palabras):** _TODO_
-- **Proposed Solution (máx. 100 palabras):** _TODO_
-- **System Snapshot:** _TODO (al menos una captura de la funcionalidad principal)_
-- **Implemented Features:** _TODO (iconos, diagramas o descripciones cortas)_
-- **Technology Stack:** _TODO_
-- **Project Links:** Repositorio _TODO_ · Aplicación desplegada _TODO_
+`ARRASTRAR AQUÍ LA INFOGRAFÍA`
 
 ---
 
@@ -713,19 +764,38 @@ Repositorio en GitHub: _TODO (enlace)_
 
 #### 6.1. Technical Limitations
 
-_TODO: explicación breve de cada limitación técnica._
+- **SQLite database.** It is simple to deploy, but it allows only one write at a time, so it would not support many laboratories working simultaneously. A production version should move to PostgreSQL.
+- **Single server without backups.** The application, the database and the uploaded files live on one EC2 instance. If the instance is lost, the data is lost; there are no automatic backups yet (requirement DR08 of Deliverable 1).
+- **Temporary environment.** The AWS Academy Learner Lab stops the instance at the end of each session, so the application is not available all the time.
+- **HTTP without encryption.** The application is served over HTTP without a certificate, so the data is not encrypted in transit, which Deliverable 1 required for clinical data.
+- **Time zone in UTC.** The dates are computed in UTC, so a case registered after 7 p.m. in Colombia counts for the next day in the analytics. Setting the time zone to `America/Bogota` solves it.
+- **Approximate completion date.** The cases do not store the exact date in which they were completed, so the turnaround of the operational reports (FR-07) and the completed cases of the technician workload (FR-29) use the date of the last update of the case.
 
 #### 6.2. Functional Limitations
 
-_TODO: explicación breve de cada limitación funcional._
+- **No patient records.** The patient information is written in the description of the case; there is no patient entity, so the cases of one patient cannot be grouped or searched.
+- **Shared inventory.** The materials are not linked to a laboratory, so all the laboratories share the same inventory and the same stock alerts.
+- **Clinic accounts are created by the administrator.** A clinic cannot sign up by itself: its accounts are created and linked to the clinic from the Django administration site.
+- **In-app notifications only.** The notifications appear inside DentiFlow; nobody is warned by email or on their phone.
+- **Laboratory search without availability.** The search filters by city, service and rating, but not by the current capacity of each laboratory.
+- **Interface only in English.** The users of the target market speak Spanish.
 
 #### 6.3. Planned but Not Completed
 
-_TODO: funcionalidades planeadas que no se completaron (p. ej., requisitos Could Have pendientes)._
+- **Internal Chat (FR-17).** Communication between the clinic and the laboratory still depends on notifications and on the information of the case.
+- **Case Comments (FR-30).** Only the stage changes accept a comment; there are no free comments on a case.
+- **File Preview (FR-31).** STL files and X-rays have to be downloaded to be viewed.
+- **Favorite Cases (FR-32), Email Notifications (FR-35) and Case Archive (FR-36).** Could Have requirements that were left out to prioritize the Must and Should Have requirements.
+- **Two usability improvements** found in the usability analysis (section 3): the message for users without access to any laboratory and the hint that explains when a technician can be assigned.
 
 #### 6.4. Future Enhancements
 
-_TODO: mejoras futuras que aumentarían el valor del sistema (p. ej., FR-18 Billing, FR-19 Multi-tenant, FR-20 AI Quality Assistant)._
+- **Billing (FR-18).** Invoices generated from the delivered cases, so the laboratory can charge from the same platform.
+- **Multi-tenant SaaS (FR-19).** Each laboratory as an independent organization with its own users, inventory and configuration, which turns DentiFlow into the SaaS of the vision.
+- **Email and WhatsApp notifications.** Warn the clinic when its case is delivered or delayed, without having to open the application.
+- **3D preview of STL files** inside the case, so the technician and the dentist review the design without external software.
+- **Predictive analytics.** Use the history of production times to estimate the delivery date of each new case and warn early about the cases that will be late.
+- **AI Quality Assistant (FR-20).** Review the photographs of the finished work to detect defects before the delivery.
 
 ---
 
@@ -733,44 +803,61 @@ _TODO: mejoras futuras que aumentarían el valor del sistema (p. ej., FR-18 Bill
 
 #### 7.1. Backlog
 
-_Requisitos con criterios de aceptación, estado actualizado, tareas y responsables._
+The full backlog is managed in the [GitHub Project of DentiFlow](https://github.com/ssalazaro8/DentiFlow/issues), one issue per requirement with its priority, requirement, tasks, responsible member and sprint label. The Sprint 4 backlog is:
 
-| ID | User Story / Requirement | Acceptance Criteria | Status | Tasks | Responsible |
+| ID | Requirement | Acceptance Criteria | Status | Tasks | Responsible |
 |---|---|---|---|---|---|
-| _TODO_ | _TODO_ | _TODO_ | _TODO_ | _TODO_ | _TODO_ |
+| [FR-16](https://github.com/ssalazaro8/DentiFlow/issues/60) | **User Roles (Must).** WHILE a user performs an operation THE DentiFlow system SHALL enforce the permissions of that user's role, rejecting every operation the role does not allow and showing each role only the screens it uses. | Each role only sees and opens its own screens; any other operation answers "access denied". Each role starts on its own page. A clinic only sees its own cases. | Done | Link each user to their laboratory or clinic · Validate the role on every screen · Give each role its home page and menu | Santiago Meneses |
+| [FR-14](https://github.com/ssalazaro8/DentiFlow/issues/46) | **Laboratory Analytics (Should).** IF a laboratory manager requests analytical metrics THEN THE DentiFlow system SHOULD display the evolution of the case volume, the average production time and the on-time delivery percentage, grouped by week or by month. | The three indicators are shown in charts for the last 12 weeks or months. Only the data of the manager's laboratory is used. A message appears when there is not enough data. | Done | Compute the three indicators per period · Display them in charts by week or month · Message when there is not enough data | Santiago Meneses |
+| [FR-34](https://github.com/ssalazaro8/DentiFlow/issues/56) | **Delivery Calendar (Could).** IF a user wants to plan the upcoming deliveries THEN THE DentiFlow system COULD display a monthly calendar of the dental cases placed on their due date, highlighting the overdue cases. | Each case appears on its due date; overdue cases in red and delivered cases crossed out. The user can move between months and open each case. Only the cases the user can see are shown. | Done | Build the monthly calendar · Highlight overdue and delivered cases and move between months · Open the case from the calendar | Santiago Meneses |
+| [FR-37](https://github.com/ssalazaro8/DentiFlow/issues/57) | **Production Stage Analytics (Should).** IF a laboratory manager wants to identify production bottlenecks THEN THE DentiFlow system SHOULD display the average time that the cases spend in each production stage. | The average time per stage is computed from the stage changes and shown in a chart, highlighting the slowest stage. It can be filtered by service type and date range. | Done | Compute the time per stage · Chart highlighting the slowest stage · Filters by service and dates | Samuel Salazar |
+| [FR-29](https://github.com/ssalazaro8/DentiFlow/issues/58) | **Technician Workload (Should).** WHILE a laboratory manager assigns a technician to a dental case THE DentiFlow system SHOULD display the workload of each technician of the laboratory. | The assignment screen shows the active cases and the cases completed in the last 30 days of each technician, highlighting the ones without work and the busiest one. | Done | Compute the workload of each technician · Show it in the assignment screen · Highlight idle and busiest technicians | Samuel Salazar |
+| [FR-12](https://github.com/ssalazaro8/DentiFlow/issues/45) | **Notifications (Should).** AS SOON AS a dental case changes its status or a material reaches its reorder level THE DentiFlow system SHOULD notify each user involved. | A notification is created on every status change and on every new stock alert, identifying the case or material. The user sees the pending ones and can mark them as read. | Done | Create the notification record · Generate it automatically · List and mark as read | Juan Fernando Duque |
+| [FR-38](https://github.com/ssalazaro8/DentiFlow/issues/59) | **Material Consumption Analytics (Should).** IF a laboratory manager reviews the use of materials THEN THE DentiFlow system SHOULD display the weekly consumption of each material, the average consumption per service type and the estimated days until the reorder level. | The three results are shown in charts; the days until the reorder level use the average daily consumption of the last 30 days. A message appears when a material has no recorded consumption. | Done | Compute weekly consumption and average per service · Estimate days until reorder level · Charts and empty-data messages | Juan Fernando Duque |
+
+The backlog of the previous sprints (Sprints 1 to 3) is in the closed issues of the repository and in the deliverables of this wiki.
 
 #### 7.2. Weekly Meetings
 
-_Registrar cada reunión semanal. Cada estudiante responde: ¿Qué hice la semana pasada? ¿Qué voy a hacer esta semana? ¿Hay obstáculos?_ Las reuniones con el Product Owner deben registrarse también.
+The weekly meetings are recorded in the [Meetings](https://github.com/ssalazaro8/DentiFlow/wiki/Meetings) page of this wiki. In each one, every member answers what they did last week, what they will do this week and which obstacles they found.
 
-**Semana _TODO_ — fecha _TODO_**
+| Week | Sprint |
+|---|---|
+| 22/07 - 28/07 · 29/07 - 04/08 · 05/08 - 11/08 | Sprint 1 |
+| 12/08 - 18/08 · 19/08 - 25/08 · 26/08 - 01/09 · 02/09 - 08/09 | Sprint 2 |
+| 09/09 - 15/09 · 16/09 - 21/09 · 22/09 - 28/09 · 29/09 - 04/10 · 05/10 - 13/10 | Sprint 3 |
+| 14/10 - 20/10 · 19/10 - 26/10 · 26/10 - 02/11 | Sprint 4 |
 
-| Integrante | ¿Qué hice la semana pasada? | ¿Qué voy a hacer esta semana? | ¿Obstáculos? |
-|---|---|---|---|
-| _TODO_ | _TODO_ | _TODO_ | _TODO_ |
+The feedback of the professor in each Sprint Review was taken as the input for the following sprint. For example, the review of Deliverable 3 asked to avoid crossings in the component diagram and to show the component of each table in the data model; both changes are in sections 2.2 and 2.3.
 
 #### 7.3. Retrospective
 
-_Registrar la retrospectiva de cada Sprint, después de la Sprint Review._
+> ⚠️ **CONFIRMAR CON EL EQUIPO DESPUÉS DE LA SPRINT REVIEW** — borrador basado en lo que pasó en el Sprint 4.
 
-**Sprint _TODO_**
+**Sprint 4**
 
-- **¿Qué debemos seguir haciendo? (buenas prácticas):** _TODO_
-- **¿Qué debemos empezar a hacer? (mejoras de proceso):** _TODO_
-- **¿Qué debemos dejar de hacer? (problemas de proceso y cuellos de botella):** _TODO_
+- **What should we continue to do? (best practices)**
+  - Writing each requirement as an issue with its tasks before starting, so everybody knew what "done" meant.
+  - Working on personal branches and integrating through pull requests, reviewing the conflicts before merging.
+  - Writing automated tests for each requirement: the project reached 192 tests, which let us integrate the work of three people without breaking what already worked.
+  - Loading realistic demo data (`seed_demo`), which made the analytics features meaningful in the demo.
+- **What should we start doing? (process improvements)**
+  - Merging the changes that affect the whole application (such as the user roles) at the beginning of the sprint, so the other features are built on top of them.
+  - Integrating more often during the sprint instead of near the end, to keep the conflicts small.
+  - Closing the issue of a requirement in the same pull request that completes it (`Closes #n`).
+  - Running usability tests earlier, while there is still time to implement every improvement found.
+- **What should we stop doing? (process problems and bottlenecks)**
+  - Leaving the deployment for the end of the project.
+  - Merging pull requests before checking them against the latest version of `main`.
 
 ---
 
 ### 8. Sprint Review
 
-_La revisión se realiza en clase._
+The review is presented in class over the deployed application.
 
-- **Pitch:** _TODO (un solo integrante)_
-- **Demo por integrante** (funcionalidades más representativas del problema, sobre la aplicación desplegada):
-  - _TODO integrante 1 — requisitos desarrollados en el Sprint_
-  - _TODO integrante 2 — requisitos desarrollados en el Sprint_
-
----
-
-#
-
+- **Pitch:** `NOMBRE DEL INTEGRANTE`
+- **Demo by member:**
+  - **Santiago Meneses** — FR-16 User Roles (the same case seen by the administrator, the technician and the clinic), FR-14 Laboratory Analytics and FR-34 Delivery Calendar.
+  - **Samuel Salazar** — FR-37 Production Stage Analytics and FR-29 Technician Workload.
+  - **Juan Fernando Duque** — FR-12 Notifications and FR-38 Material Consumption Analytics.
