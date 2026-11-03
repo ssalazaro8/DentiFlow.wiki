@@ -547,8 +547,6 @@ https://drive.google.com/file/d/1tlJmx8XvQv2e7exSxl3vzHpKSl-Rev4u/view?usp=shari
 # Deliverable 4
 ## PMV + Documentation
 
-> Pegar esta sección al final de la página `Deliverables` de la wiki, después del bloque de Deliverable 3 (separada con `---`), igual que en los entregables anteriores.
-
 ---
 
 ### 1. Validation of Product Vision and Course Requirements
