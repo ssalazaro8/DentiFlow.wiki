@@ -542,3 +542,232 @@ https://drive.google.com/file/d/1L-dW5X9L86yUxu8oE5AdJITU_X6t-OjI/view?usp=shari
 #### Video experiencia de usuario
 https://drive.google.com/file/d/1tlJmx8XvQv2e7exSxl3vzHpKSl-Rev4u/view?usp=sharing
 
+
+
+# Deliverable 4
+## PMV + Documentation
+
+> Pegar esta sección al final de la página `Deliverables` de la wiki, después del bloque de Deliverable 3 (separada con `---`), igual que en los entregables anteriores.
+
+---
+
+### 1. Validation of Product Vision and Course Requirements
+
+#### 1.1. Product Vision Board Validation
+
+How the final product fulfills each element of the Product Vision Board defined at the beginning of the project.
+
+| Element | Initial Definition | Achievement Level | Evidence |
+|---|---|---|---|
+| Vision | _TODO_ | _TODO_ | _TODO_ |
+| Target group | _TODO_ | _TODO_ | _TODO_ |
+| Needs | _TODO_ | _TODO_ | _TODO_ |
+| Product | _TODO_ | _TODO_ | _TODO_ |
+| Business Goals | _TODO_ | _TODO_ | _TODO_ |
+
+#### 1.2. Data Analytics Requirement Validation
+
+How the project incorporates data analytics capabilities.
+
+| Analytics Feature | Data Used | Insight Generated | Decision Supported |
+|---|---|---|---|
+| Production Dashboard (FR-06) | _TODO_ | _TODO_ | _TODO_ |
+| Operational Reports (FR-07) | _TODO_ | _TODO_ | _TODO_ |
+| Laboratory Analytics (FR-14) | _TODO_ | _TODO_ | _TODO_ |
+| Technician Workload (FR-29) | _TODO_ | _TODO_ | _TODO_ |
+| _TODO_ | _TODO_ | _TODO_ | _TODO_ |
+
+#### 1.3. Project Requirements
+
+All functional requirements from Deliverable 1, with their development status. Requirements added during development go at the end of the table.
+
+| Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
+|---|---|---|---|---|
+| FR-01 | Dental Case Management | | | |
+| FR-02 | Digital Case Files Management | | | |
+| FR-03 | Production Workflow Management | | | |
+| FR-04 | Dental Clinic Management | | | |
+| FR-05 | Material Inventory Management | | | |
+| FR-08 | Laboratory Search | | | |
+| FR-15 | Authentication | | | |
+| FR-16 | User Roles | | | |
+| FR-21 | Laboratory User Management | | | |
+| FR-22 | Case Status History | | | |
+| FR-23 | Workflow Stage Configuration | | | |
+| FR-24 | Case File Download | | | |
+| FR-06 | Production Dashboard | | | |
+| FR-07 | Operational Reports | | | |
+| FR-09 | Technician Assignment | | | |
+| FR-10 | Case Tracking | | | |
+| FR-11 | Production Timeline | | | |
+| FR-12 | Notifications | | | |
+| FR-13 | Material Tracking | | | |
+| FR-14 | Laboratory Analytics | | | |
+| FR-25 | Case Search | | | |
+| FR-26 | Case Filtering | | | |
+| FR-27 | Delivery Registration | | | |
+| FR-28 | Inventory Alerts | | | |
+| FR-29 | Technician Workload | | | |
+| FR-17 | Internal Chat | | | |
+| FR-30 | Case Comments | | | |
+| FR-31 | File Preview | | | |
+| FR-32 | Favorite Cases | | | |
+| FR-33 | Report Export | | | |
+| FR-34 | Delivery Calendar | | | |
+| FR-35 | Email Notifications | | | |
+| FR-36 | Case Archive | | | |
+| FR-18 | Billing (Won't Have, out of scope) | No | — | — |
+| FR-19 | Multi-tenant Support (Won't Have, out of scope) | No | — | — |
+| FR-20 | AI Quality Assistant (Won't Have, out of scope) | No | — | — |
+| _TODO_ | _New requirement added during development_ | | | |
+
+#### 1.4. Deployment Validation
+
+- **Deployment URL:** _TODO_
+- **Screenshot of the deployed application:** _TODO (insertar imagen)_
+- **Deployment limitations:** _TODO_
+
+<!-- Si la aplicación no es pública, explicar el motivo y adjuntar evidencia alternativa del despliegue exitoso. -->
+
+---
+
+### 2. System Design
+
+#### 2.1. Deployment View
+
+_Deployment Diagram (UML) que muestra cómo se integran los elementos del sistema: producto físico, software, hardware y redes. Incluir nombres y versiones de las tecnologías._
+
+<img src="_TODO_" alt="Deployment Diagram" width="800">
+
+| Node | Technology | Version |
+|---|---|---|
+| Client | Web browser | _TODO_ |
+| Application server | _TODO_ | _TODO_ |
+| Database | _TODO_ | _TODO_ |
+| File storage | _TODO_ | _TODO_ |
+
+#### 2.2. Implementation View
+
+_Component Diagram (UML) con los módulos de software y sus relaciones de dependencia. Debe representar todos los requisitos funcionales desarrollados._
+
+<img src="_TODO_" alt="Component Diagram" width="800">
+
+#### 2.3. Data Model
+
+_Modelo de datos del software (se sugiere un modelo relacional estandarizado)._
+
+<img src="_TODO_" alt="Data Model" width="800">
+
+---
+
+### 3. Usability Analysis
+
+_Describir las actividades de validación de usabilidad realizadas con usuarios potenciales (participantes, método, tareas)._
+
+_TODO: descripción de las actividades._
+
+| Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
+|---|---|---|
+| _TODO_ | _TODO_ | _TODO_ |
+| _TODO_ | _TODO_ | _TODO_ |
+| _TODO_ | _TODO_ | _TODO_ |
+
+---
+
+### 4. Repository
+
+Repositorio en GitHub: _TODO (enlace)_
+
+- Cada integrante debe tener commits en el repositorio.
+- Cada commit con comentario descriptivo que indique el requisito que se desarrolla.
+
+**README – requisitos previos e instalación**
+
+- Librerías que deben instalarse antes de ejecutar el programa: _TODO_
+- Comandos de instalación (con sus parámetros): _TODO_
+
+**README – ejecución**
+
+- Comandos para ejecutar el programa (con sus parámetros): _TODO_
+
+---
+
+### 5. Executive Project Infographic
+
+<img src="_TODO_" alt="Executive Project Infographic" width="800">
+
+- **Project Overview:** Nombre del proyecto _TODO_ · Integrantes _TODO_ · Product Owner / Cliente _TODO_
+- **Problem Statement (máx. 50 palabras):** _TODO_
+- **Proposed Solution (máx. 100 palabras):** _TODO_
+- **System Snapshot:** _TODO (al menos una captura de la funcionalidad principal)_
+- **Implemented Features:** _TODO (iconos, diagramas o descripciones cortas)_
+- **Technology Stack:** _TODO_
+- **Project Links:** Repositorio _TODO_ · Aplicación desplegada _TODO_
+
+---
+
+### 6. Limitations and Future Work
+
+#### 6.1. Technical Limitations
+
+_TODO: explicación breve de cada limitación técnica._
+
+#### 6.2. Functional Limitations
+
+_TODO: explicación breve de cada limitación funcional._
+
+#### 6.3. Planned but Not Completed
+
+_TODO: funcionalidades planeadas que no se completaron (p. ej., requisitos Could Have pendientes)._
+
+#### 6.4. Future Enhancements
+
+_TODO: mejoras futuras que aumentarían el valor del sistema (p. ej., FR-18 Billing, FR-19 Multi-tenant, FR-20 AI Quality Assistant)._
+
+---
+
+### 7. Project Management
+
+#### 7.1. Backlog
+
+_Requisitos con criterios de aceptación, estado actualizado, tareas y responsables._
+
+| ID | User Story / Requirement | Acceptance Criteria | Status | Tasks | Responsible |
+|---|---|---|---|---|---|
+| _TODO_ | _TODO_ | _TODO_ | _TODO_ | _TODO_ | _TODO_ |
+
+#### 7.2. Weekly Meetings
+
+_Registrar cada reunión semanal. Cada estudiante responde: ¿Qué hice la semana pasada? ¿Qué voy a hacer esta semana? ¿Hay obstáculos?_ Las reuniones con el Product Owner deben registrarse también.
+
+**Semana _TODO_ — fecha _TODO_**
+
+| Integrante | ¿Qué hice la semana pasada? | ¿Qué voy a hacer esta semana? | ¿Obstáculos? |
+|---|---|---|---|
+| _TODO_ | _TODO_ | _TODO_ | _TODO_ |
+
+#### 7.3. Retrospective
+
+_Registrar la retrospectiva de cada Sprint, después de la Sprint Review._
+
+**Sprint _TODO_**
+
+- **¿Qué debemos seguir haciendo? (buenas prácticas):** _TODO_
+- **¿Qué debemos empezar a hacer? (mejoras de proceso):** _TODO_
+- **¿Qué debemos dejar de hacer? (problemas de proceso y cuellos de botella):** _TODO_
+
+---
+
+### 8. Sprint Review
+
+_La revisión se realiza en clase._
+
+- **Pitch:** _TODO (un solo integrante)_
+- **Demo por integrante** (funcionalidades más representativas del problema, sobre la aplicación desplegada):
+  - _TODO integrante 1 — requisitos desarrollados en el Sprint_
+  - _TODO integrante 2 — requisitos desarrollados en el Sprint_
+
+---
+
+#
+
