@@ -851,13 +851,3 @@ The feedback of the professor in each Sprint Review was taken as the input for t
   - Merging pull requests before checking them against the latest version of `main`.
 
 ---
-
-### 8. Sprint Review
-
-The review is presented in class over the deployed application.
-
-- **Pitch:** `NOMBRE DEL INTEGRANTE`
-- **Demo by member:**
-  - **Santiago Meneses** — FR-16 User Roles (the same case seen by the administrator, the technician and the clinic), FR-14 Laboratory Analytics and FR-34 Delivery Calendar.
-  - **Samuel Salazar** — FR-37 Production Stage Analytics and FR-29 Technician Workload.
-  - **Juan Fernando Duque** — FR-12 Notifications and FR-38 Material Consumption Analytics.
