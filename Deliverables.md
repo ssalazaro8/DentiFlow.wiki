@@ -660,19 +660,21 @@ _Modelo de datos del software (se sugiere un modelo relacional estandarizado)._
 
 ### 3. Usability Analysis
 
-Se realizaron dos actividades de validación de usabilidad:
+### 3. Usability Analysis
 
-- **Revisión heurística con un experto UX/UI de Sapiencia:** evaluó la navegación, la jerarquía visual y el contraste de la interfaz de casos, asignación de técnicos y analítica de etapas.
-- **Prueba de recorrido con una endodoncista** (familiar de un compañero del equipo), como usuaria potencial de clínica: revisó el estado de sus casos y la información de entrega, sin guía previa.
+Two usability validation activities were conducted with potential users:
+
+- **Heuristic review with a UX/UI expert from Sapiencia:** evaluated navigation, visual hierarchy and contrast across the case screens, technician assignment and stage analytics.
+- **Walkthrough with an endodontist** (a relative of a team member's classmate), acting as a potential clinic user: checked the status of her cases and the delivery information, without prior guidance.
 
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
 | The production timeline failed with a server error when a stage change had no responsible user recorded. | High | Implemented: the timeline shows "System" when no responsible user is recorded. |
-| Technician assignment gave no information about each technician's current load, so the laboratory could not balance work. | High | Implemented: the assignment screen shows a workload table (active cases and cases completed in the last 30 days), highlighting technicians with no active cases and the one with the highest load. |
+| Technician assignment showed no information about each technician's current load, so the laboratory could not balance work. | High | Implemented: the assignment screen shows a workload table (active cases and cases completed in the last 30 days), highlighting technicians with no active cases and the one with the highest load. |
 | Users could not see which cases each technician was handling or how far along they were. | Medium | Implemented: a per-laboratory "Technicians" page lists each technician's cases with stage and a progress bar. |
 | The laboratory could not identify production bottlenecks. | Medium | Implemented: a stage analytics screen shows the average time per stage, with filters by service type and date range, and highlights the slowest stage. |
 | The "Delivery Information" block had low-contrast labels on a solid green background, making it hard to read. | Medium | Implemented: the block uses a light green background with readable labels. |
-| The case list shows "No dental cases registered" to users who are not authorized for any laboratory, which looks like an empty system. | High | Planned: show a message explaining that access depends on laboratory authorization. |
+| The case list shows "No dental cases registered" to users not authorized for any laboratory, which looks like an empty system. | High | Planned: show a message explaining that access depends on laboratory authorization. |
 | The "Assign technician" button only appears when a case is accepted, and users did not know why it was missing on other cases. | Medium | Planned: show a short hint explaining when assignment becomes available. |
 
 ### 4. Repository
